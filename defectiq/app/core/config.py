@@ -8,6 +8,7 @@ class Settings(BaseSettings):
     google_api_key: str = ""
     groq_api_key: str = ""
     openai_api_key: str = ""
+    gemini_model: str = "gemini-3.8-flash"
     postgres_url: str = "postgresql+psycopg2://defectiq:defectiq@localhost:5432/defectiq"
     qdrant_url: str = "http://localhost:6333"
     compass_mock_url: str = "http://localhost:8001"
