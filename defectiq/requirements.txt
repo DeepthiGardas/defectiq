@@ -9,6 +9,7 @@ pandas
 openpyxl
 httpx
 tenacity
+google-genai
 qdrant-client
 langchain
 langchain-core
@@ -16,7 +17,10 @@ langchain-community
 langchain-google-genai
 langchain-groq
 langgraph
+pypdf
+python-docx
+python-pptx
+beautifulsoup4
 pytest
 pytest-asyncio
 ruff
-google-genai

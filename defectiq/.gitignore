@@ -25,3 +25,8 @@ pgdata/
 .DS_Store
 .vscode/
 .idea/
+
+# Keep the synthetic corpus (small, fictional)
+!data/corpus/**
+!data/corpus_updates/**
+!data/corpus_experiments/**
