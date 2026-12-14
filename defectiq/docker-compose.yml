@@ -19,11 +19,4 @@ services:
   #   env_file: .env
   #   ports: ["8000:8000"]
   #   depends_on: [postgres, qdrant]
-  # compass_mock:
-  #   build: .
-  #   command: uvicorn mocks.compass_mock.main:app --host 0.0.0.0 --port 8001
-  #   ports: ["8001:8001"]
-  # cvms_mock:
-  #   build: .
-  #   command: uvicorn mocks.cvms_mock.main:app --host 0.0.0.0 --port 8002
-  #   ports: ["8002:8002"]
+ 
