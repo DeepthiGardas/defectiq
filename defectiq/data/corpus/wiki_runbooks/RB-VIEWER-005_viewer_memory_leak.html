@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Viewer Memory Leak Runbook</title>
+<meta name="author" content="Asha Verma">
+</head>
+<body>
+<h1>Viewer Memory Leak Runbook</h1>
+<h2>Document control</h2>
+<table border="1" cellpadding="4">
+<tr><th>Field</th><th>Value</th></tr>
+<tr><td>Document ID</td><td>RB-VIEWER-005</td></tr>
+<tr><td>Version</td><td>1.0</td></tr>
+<tr><td>Owner</td><td>Asha Verma</td></tr>
+<tr><td>Department</td><td>Engineering</td></tr>
+<tr><td>Classification</td><td>engineering</td></tr>
+<tr><td>Last updated</td><td>2025-12-05</td></tr>
+</table>
+<h2>Trigger</h2>
+<p>Trigger when memory is above 85% and rising for more than 1 hour on a viewer host.</p>
+<h2>Diagnosis and mitigation steps</h2>
+<ol>
+<li>Capture a heap dump from the affected host.</li>
+<li>Restart the host in a low-traffic window.</li>
+<li>If two or more hosts are affected, treat it as SEV2.</li>
+<li>Attach the heap dump to the defect ticket.</li>
+</ol>
+<h2>Escalation</h2>
+<table border="1" cellpadding="4">
+<tr><th>Severity</th><th>Page</th><th>Acknowledge within</th></tr>
+<tr><td>SEV3</td><td>Primary on-call</td><td>next business day</td></tr>
+</table>
+</body>
+</html>

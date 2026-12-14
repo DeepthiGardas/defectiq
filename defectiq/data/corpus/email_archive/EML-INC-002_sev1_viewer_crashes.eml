@@ -1,0 +1,13 @@
+From: dev.patel@example.com
+To: eng-oncall@example.com
+Subject: [SEV1] Viewer crashes after release 4.2.1 - INC-002
+Date: Thu, 08 Jan 2026 09:08:00 -0000
+Message-ID: <inc002-1@example.com>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+41% of viewer sessions are crashing since release 4.2.1. Rolling back to 4.2.=
+0 now using the RB-VIEWER-002 rollback command.
+
+Dev

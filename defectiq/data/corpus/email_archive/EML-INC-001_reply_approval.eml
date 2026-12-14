@@ -1,0 +1,14 @@
+From: rohan.mehta@example.com
+To: eng-oncall@example.com
+Subject: Re: [SEV2] Export latency high - INC-001
+Date: Sun, 04 Jan 2026 14:20:00 -0000
+Message-ID: <inc001-2@example.com>
+In-Reply-To: <inc001-1@example.com>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Approved. Go ahead and enable the streaming flag. Please include the memory g=
+raph in the postmortem.
+
+Rohan

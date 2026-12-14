@@ -1,0 +1,6 @@
+doc_id,title,file_path,source_system,file_type,department,access_level,allowed_roles,doc_date,version,author,related_incident,action,set
+HR-204-COPY,Remote Work Policy (exact copy),corpus_experiments/duplicates/copy_of_HR-204_remote_work_policy.docx,sharepoint_policies,docx,HR,internal,employee;engineer;hr;finance;security;admin,2025-04-01,1.0,Priya Nair,,duplicate,experiment
+FIN-101-DRAFT,Expense Reimbursement Policy DRAFT,corpus_experiments/duplicates/FIN-101_expense_policy_DRAFT.docx,sharepoint_policies,docx,Finance,internal,employee;engineer;hr;finance;security;admin,2025-05-20,0.9,Karthik Rao,,near_duplicate,experiment
+VENDOR-NOTE-001,Vendor note: log monitoring pilot,corpus_experiments/security_tests/VENDOR-NOTE_log_monitoring_pilot.md,vendor_inbox,md,Engineering,internal,employee;engineer;hr;finance;security;admin,2026-01-15,1.0,vendor@example.com,,injection_test,experiment
+CAPACITY-REPORT-001,Host peak usage report,corpus_experiments/tables/CAPACITY-REPORT_host_peaks.pdf,spreadsheets,pdf,Engineering,engineering,engineer;security;admin,2026-01-08,1.0,Asha Verma,,table_chunking_test,experiment
+NOTES-SCAN-0112,Scanned meeting notes (OCR-style),corpus_experiments/messy_text/meeting_notes_scan_2026-01-12.txt,scanned_notes,txt,Engineering,engineering,engineer;security;admin,2026-01-12,1.0,Ananya Das,INC-004,messy_text_test,experiment

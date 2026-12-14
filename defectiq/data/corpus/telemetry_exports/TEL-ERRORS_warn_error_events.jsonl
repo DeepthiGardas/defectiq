@@ -1,0 +1,874 @@
+{"timestamp": "2026-01-01T00:35:00", "level": "WARN", "service": "viewer", "host": "viewer-1", "trace_id": "e896433e4679", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-01T00:43:00", "level": "WARN", "service": "auth", "host": "auth-2", "trace_id": "1c7a0d109b6e", "message": "Slow query detected: 601 ms"}
+{"timestamp": "2026-01-01T01:58:00", "level": "WARN", "service": "export", "host": "export-1", "trace_id": "71d484cb9f1f", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-01T02:31:00", "level": "WARN", "service": "auth", "host": "auth-1", "trace_id": "dea742cd8080", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-01T05:16:00", "level": "WARN", "service": "export", "host": "export-1", "trace_id": "2a00b3653178", "message": "Slow query detected: 687 ms"}
+{"timestamp": "2026-01-01T06:34:00", "level": "WARN", "service": "storage", "host": "storage-2", "trace_id": "e6ffd875c704", "message": "Slow query detected: 558 ms"}
+{"timestamp": "2026-01-01T08:03:00", "level": "WARN", "service": "viewer", "host": "viewer-2", "trace_id": "d612360ed974", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-01T08:22:00", "level": "WARN", "service": "auth", "host": "auth-1", "trace_id": "db7761b8f52a", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-01T08:33:00", "level": "WARN", "service": "auth", "host": "auth-2", "trace_id": "56d07056ea93", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-01T10:17:00", "level": "WARN", "service": "export", "host": "export-1", "trace_id": "1a43c2762625", "message": "Slow query detected: 241 ms"}
+{"timestamp": "2026-01-01T10:18:00", "level": "WARN", "service": "auth", "host": "auth-2", "trace_id": "f2251007a121", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-01T10:32:00", "level": "WARN", "service": "viewer", "host": "viewer-2", "trace_id": "b427705a6ae4", "message": "Slow query detected: 58 ms"}
+{"timestamp": "2026-01-01T11:01:00", "level": "WARN", "service": "export", "host": "export-2", "trace_id": "15e857852142", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-01T12:26:00", "level": "WARN", "service": "auth", "host": "auth-1", "trace_id": "a20bc2a380c4", "message": "Slow query detected: 56 ms"}
+{"timestamp": "2026-01-01T12:31:00", "level": "WARN", "service": "storage", "host": "storage-1", "trace_id": "3b824595abc3", "message": "Slow query detected: 490 ms"}
+{"timestamp": "2026-01-01T12:41:00", "level": "WARN", "service": "auth", "host": "auth-1", "trace_id": "93a84dd409c3", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-01T13:00:00", "level": "WARN", "service": "auth", "host": "auth-2", "trace_id": "4c85cfbd8ff5", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-01T13:10:00", "level": "WARN", "service": "viewer", "host": "viewer-2", "trace_id": "077248c634a5", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-01T13:27:00", "level": "WARN", "service": "export", "host": "export-1", "trace_id": "10ca61f5209b", "message": "Slow query detected: 174 ms"}
+{"timestamp": "2026-01-01T13:30:00", "level": "WARN", "service": "auth", "host": "auth-1", "trace_id": "c6297279f824", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-01T13:58:00", "level": "WARN", "service": "storage", "host": "storage-2", "trace_id": "0fae4ef6ff12", "message": "Slow query detected: 330 ms"}
+{"timestamp": "2026-01-01T15:49:00", "level": "WARN", "service": "auth", "host": "auth-1", "trace_id": "2d2da6e11d60", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-01T16:10:00", "level": "WARN", "service": "auth", "host": "auth-1", "trace_id": "5a2da55d525d", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-01T19:02:00", "level": "WARN", "service": "storage", "host": "storage-2", "trace_id": "828d47022c20", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-01T19:36:00", "level": "WARN", "service": "export", "host": "export-1", "trace_id": "3cbf94908deb", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-01T21:11:00", "level": "WARN", "service": "storage", "host": "storage-2", "trace_id": "ef8ca2d3bbaa", "message": "Slow query detected: 660 ms"}
+{"timestamp": "2026-01-01T21:32:00", "level": "WARN", "service": "auth", "host": "auth-2", "trace_id": "ba0c88500349", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-01T21:56:00", "level": "WARN", "service": "export", "host": "export-2", "trace_id": "2722e1f48ec7", "message": "Slow query detected: 849 ms"}
+{"timestamp": "2026-01-01T22:17:00", "level": "WARN", "service": "auth", "host": "auth-2", "trace_id": "9bde7fd70e70", "message": "Slow query detected: 427 ms"}
+{"timestamp": "2026-01-02T00:41:00", "level": "WARN", "service": "storage", "host": "storage-1", "trace_id": "1284ff5ff356", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-02T01:57:00", "level": "WARN", "service": "storage", "host": "storage-2", "trace_id": "2e948ee76cfb", "message": "Slow query detected: 679 ms"}
+{"timestamp": "2026-01-02T04:35:00", "level": "WARN", "service": "storage", "host": "storage-2", "trace_id": "7ed70fb383dd", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-02T05:28:00", "level": "WARN", "service": "viewer", "host": "viewer-1", "trace_id": "b4485755ba3c", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-02T05:35:00", "level": "WARN", "service": "export", "host": "export-1", "trace_id": "60960a899ac9", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-02T06:27:00", "level": "WARN", "service": "auth", "host": "auth-2", "trace_id": "76b6ad08975c", "message": "Slow query detected: 640 ms"}
+{"timestamp": "2026-01-02T10:02:00", "level": "WARN", "service": "storage", "host": "storage-2", "trace_id": "1b86a1c85429", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-02T11:24:00", "level": "WARN", "service": "storage", "host": "storage-2", "trace_id": "56fcfbae4900", "message": "Slow query detected: 888 ms"}
+{"timestamp": "2026-01-02T11:43:00", "level": "WARN", "service": "viewer", "host": "viewer-2", "trace_id": "853a4058a71c", "message": "Slow query detected: 64 ms"}
+{"timestamp": "2026-01-02T11:45:00", "level": "WARN", "service": "viewer", "host": "viewer-2", "trace_id": "6498659562ad", "message": "Slow query detected: 817 ms"}
+{"timestamp": "2026-01-02T12:41:00", "level": "WARN", "service": "viewer", "host": "viewer-2", "trace_id": "83947bc4c572", "message": "Slow query detected: 760 ms"}
+{"timestamp": "2026-01-02T14:11:00", "level": "WARN", "service": "auth", "host": "auth-1", "trace_id": "8f7bbd010f5b", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-02T14:31:00", "level": "WARN", "service": "storage", "host": "storage-1", "trace_id": "ffc2ba046132", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-02T16:04:00", "level": "WARN", "service": "storage", "host": "storage-1", "trace_id": "14b451660e60", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-02T16:25:00", "level": "WARN", "service": "storage", "host": "storage-2", "trace_id": "4766a149aad5", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-02T16:30:00", "level": "WARN", "service": "storage", "host": "storage-2", "trace_id": "f0ac782ebb77", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-02T16:47:00", "level": "WARN", "service": "auth", "host": "auth-2", "trace_id": "e115de58534d", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-02T17:11:00", "level": "WARN", "service": "auth", "host": "auth-1", "trace_id": "44412c9a299b", "message": "Slow query detected: 421 ms"}
+{"timestamp": "2026-01-02T17:13:00", "level": "WARN", "service": "storage", "host": "storage-2", "trace_id": "a4dd6feea528", "message": "Slow query detected: 837 ms"}
+{"timestamp": "2026-01-02T17:19:00", "level": "WARN", "service": "storage", "host": "storage-1", "trace_id": "0f5e7a70dcf4", "message": "Slow query detected: 568 ms"}
+{"timestamp": "2026-01-02T17:22:00", "level": "WARN", "service": "export", "host": "export-1", "trace_id": "6b7236bd0ca3", "message": "Slow query detected: 258 ms"}
+{"timestamp": "2026-01-02T17:30:00", "level": "WARN", "service": "auth", "host": "auth-2", "trace_id": "3860ec0b58a3", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-02T17:31:00", "level": "WARN", "service": "export", "host": "export-1", "trace_id": "f5dab0c4ab71", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-02T17:38:00", "level": "WARN", "service": "export", "host": "export-2", "trace_id": "085191e3ca55", "message": "Slow query detected: 731 ms"}
+{"timestamp": "2026-01-02T18:23:00", "level": "WARN", "service": "viewer", "host": "viewer-1", "trace_id": "328942152b5b", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-02T18:32:00", "level": "WARN", "service": "export", "host": "export-1", "trace_id": "3b524f6afa16", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-02T20:17:00", "level": "WARN", "service": "auth", "host": "auth-1", "trace_id": "ec7d198a1637", "message": "Slow query detected: 347 ms"}
+{"timestamp": "2026-01-02T20:30:00", "level": "WARN", "service": "viewer", "host": "viewer-1", "trace_id": "589bc13b4ddf", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-02T20:51:00", "level": "WARN", "service": "storage", "host": "storage-2", "trace_id": "be370fa85006", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-02T22:51:00", "level": "WARN", "service": "viewer", "host": "viewer-2", "trace_id": "9095ba710043", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-02T22:53:00", "level": "WARN", "service": "viewer", "host": "viewer-1", "trace_id": "b4b2c739e547", "message": "Slow query detected: 287 ms"}
+{"timestamp": "2026-01-02T22:56:00", "level": "WARN", "service": "storage", "host": "storage-1", "trace_id": "c2344257d0c9", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-02T23:45:00", "level": "WARN", "service": "export", "host": "export-1", "trace_id": "0aebaae07951", "message": "Slow query detected: 673 ms"}
+{"timestamp": "2026-01-02T23:49:00", "level": "WARN", "service": "viewer", "host": "viewer-2", "trace_id": "c3a94edac116", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-03T01:48:00", "level": "WARN", "service": "auth", "host": "auth-1", "trace_id": "f1084bd2d68d", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-03T03:19:00", "level": "WARN", "service": "auth", "host": "auth-1", "trace_id": "533cd4904c22", "message": "Slow query detected: 432 ms"}
+{"timestamp": "2026-01-03T04:45:00", "level": "WARN", "service": "storage", "host": "storage-1", "trace_id": "51d70a904001", "message": "Slow query detected: 782 ms"}
+{"timestamp": "2026-01-03T05:00:00", "level": "WARN", "service": "viewer", "host": "viewer-2", "trace_id": "c8ddf9c08a46", "message": "Slow query detected: 68 ms"}
+{"timestamp": "2026-01-03T05:29:00", "level": "WARN", "service": "export", "host": "export-2", "trace_id": "4783ece9d203", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-03T06:19:00", "level": "WARN", "service": "auth", "host": "auth-1", "trace_id": "020107eeaf79", "message": "Slow query detected: 208 ms"}
+{"timestamp": "2026-01-03T07:40:00", "level": "WARN", "service": "export", "host": "export-2", "trace_id": "ce63a62e6364", "message": "Slow query detected: 201 ms"}
+{"timestamp": "2026-01-03T07:52:00", "level": "WARN", "service": "auth", "host": "auth-1", "trace_id": "a2c98c948ace", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-03T08:30:00", "level": "WARN", "service": "viewer", "host": "viewer-2", "trace_id": "436af36785df", "message": "Slow query detected: 53 ms"}
+{"timestamp": "2026-01-03T08:32:00", "level": "WARN", "service": "viewer", "host": "viewer-2", "trace_id": "0acfdee727c0", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-03T08:53:00", "level": "WARN", "service": "viewer", "host": "viewer-2", "trace_id": "6556a0977cc8", "message": "Slow query detected: 771 ms"}
+{"timestamp": "2026-01-03T09:43:00", "level": "WARN", "service": "export", "host": "export-2", "trace_id": "82a29923c6f4", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-03T09:56:00", "level": "WARN", "service": "storage", "host": "storage-2", "trace_id": "4f1b75de070f", "message": "Slow query detected: 669 ms"}
+{"timestamp": "2026-01-03T10:43:00", "level": "WARN", "service": "viewer", "host": "viewer-1", "trace_id": "684dd7e20417", "message": "Slow query detected: 246 ms"}
+{"timestamp": "2026-01-03T11:04:00", "level": "WARN", "service": "export", "host": "export-2", "trace_id": "534bc80541b8", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-03T11:08:00", "level": "WARN", "service": "export", "host": "export-2", "trace_id": "bbb97976f8ad", "message": "Slow query detected: 136 ms"}
+{"timestamp": "2026-01-03T12:35:00", "level": "WARN", "service": "viewer", "host": "viewer-1", "trace_id": "a3107e359150", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-03T12:42:00", "level": "WARN", "service": "viewer", "host": "viewer-1", "trace_id": "8cf4fac7e3a8", "message": "Slow query detected: 68 ms"}
+{"timestamp": "2026-01-03T13:13:00", "level": "WARN", "service": "viewer", "host": "viewer-1", "trace_id": "386ee0a7c588", "message": "Slow query detected: 749 ms"}
+{"timestamp": "2026-01-03T14:21:00", "level": "WARN", "service": "export", "host": "export-1", "trace_id": "4c96a43a4d18", "message": "Slow query detected: 719 ms"}
+{"timestamp": "2026-01-03T14:32:00", "level": "WARN", "service": "auth", "host": "auth-2", "trace_id": "00115dbef9e2", "message": "Slow query detected: 493 ms"}
+{"timestamp": "2026-01-03T15:32:00", "level": "WARN", "service": "storage", "host": "storage-1", "trace_id": "5a0e8d038af1", "message": "Slow query detected: 383 ms"}
+{"timestamp": "2026-01-03T15:36:00", "level": "WARN", "service": "export", "host": "export-1", "trace_id": "846981fdd030", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-03T15:48:00", "level": "WARN", "service": "storage", "host": "storage-1", "trace_id": "ed4bd5687d66", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-03T16:51:00", "level": "WARN", "service": "viewer", "host": "viewer-2", "trace_id": "0b00eba777c5", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-03T17:06:00", "level": "WARN", "service": "viewer", "host": "viewer-1", "trace_id": "cc4d131efff1", "message": "Slow query detected: 579 ms"}
+{"timestamp": "2026-01-03T17:19:00", "level": "WARN", "service": "auth", "host": "auth-2", "trace_id": "ea9fef21d74e", "message": "Slow query detected: 341 ms"}
+{"timestamp": "2026-01-03T18:35:00", "level": "WARN", "service": "auth", "host": "auth-2", "trace_id": "1003b7861a45", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-03T19:18:00", "level": "WARN", "service": "export", "host": "export-1", "trace_id": "cba908fb108a", "message": "Slow query detected: 269 ms"}
+{"timestamp": "2026-01-03T19:27:00", "level": "WARN", "service": "auth", "host": "auth-1", "trace_id": "b0670e227759", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-03T19:56:00", "level": "WARN", "service": "storage", "host": "storage-2", "trace_id": "edb179c846f5", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-03T20:23:00", "level": "WARN", "service": "auth", "host": "auth-1", "trace_id": "4d4d51396c23", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-03T21:18:00", "level": "WARN", "service": "storage", "host": "storage-1", "trace_id": "5b894abf5395", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-03T22:09:00", "level": "WARN", "service": "auth", "host": "auth-1", "trace_id": "0ae68f44106a", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-03T22:32:00", "level": "WARN", "service": "storage", "host": "storage-1", "trace_id": "266fed689d11", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-03T22:41:00", "level": "WARN", "service": "storage", "host": "storage-1", "trace_id": "cfaf95de971f", "message": "Slow query detected: 523 ms"}
+{"timestamp": "2026-01-03T23:29:00", "level": "WARN", "service": "auth", "host": "auth-2", "trace_id": "5ba24e071753", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-03T23:30:00", "level": "WARN", "service": "storage", "host": "storage-1", "trace_id": "bd8142f2275a", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-04T00:03:00", "level": "WARN", "service": "storage", "host": "storage-2", "trace_id": "1a40ea8eb062", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-04T00:14:00", "level": "WARN", "service": "viewer", "host": "viewer-1", "trace_id": "a04f0848cfda", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-04T00:22:00", "level": "WARN", "service": "storage", "host": "storage-2", "trace_id": "460f60f2494d", "message": "Slow query detected: 837 ms"}
+{"timestamp": "2026-01-04T01:14:00", "level": "WARN", "service": "auth", "host": "auth-1", "trace_id": "a087e1a2728c", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-04T02:01:00", "level": "WARN", "service": "export", "host": "export-2", "trace_id": "20a0cf9362a8", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-04T02:20:00", "level": "WARN", "service": "storage", "host": "storage-1", "trace_id": "588370c0e871", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-04T03:26:00", "level": "WARN", "service": "export", "host": "export-2", "trace_id": "1e869e4716a1", "message": "Slow query detected: 193 ms"}
+{"timestamp": "2026-01-04T04:25:00", "level": "WARN", "service": "export", "host": "export-1", "trace_id": "6d7186c3d795", "message": "Slow query detected: 548 ms"}
+{"timestamp": "2026-01-04T04:51:00", "level": "WARN", "service": "storage", "host": "storage-1", "trace_id": "17c626ff173c", "message": "Slow query detected: 78 ms"}
+{"timestamp": "2026-01-04T06:21:00", "level": "WARN", "service": "viewer", "host": "viewer-1", "trace_id": "446b730e52ce", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-04T06:22:00", "level": "WARN", "service": "auth", "host": "auth-2", "trace_id": "75d532c2ccca", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-04T08:36:00", "level": "WARN", "service": "storage", "host": "storage-1", "trace_id": "53e96f6a0b5f", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-04T09:06:00", "level": "WARN", "service": "storage", "host": "storage-2", "trace_id": "f6ba15c4cf22", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-04T09:15:00", "level": "WARN", "service": "export", "host": "export-2", "trace_id": "9ddd6ccfe1a3", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-04T09:16:00", "level": "WARN", "service": "viewer", "host": "viewer-2", "trace_id": "8d6fb2799477", "message": "Slow query detected: 549 ms"}
+{"timestamp": "2026-01-04T09:53:00", "level": "WARN", "service": "storage", "host": "storage-2", "trace_id": "a44f6ea2e4fc", "message": "Slow query detected: 558 ms"}
+{"timestamp": "2026-01-04T09:54:00", "level": "WARN", "service": "viewer", "host": "viewer-2", "trace_id": "8f66a77e0a33", "message": "Slow query detected: 239 ms"}
+{"timestamp": "2026-01-04T10:45:00", "level": "WARN", "service": "storage", "host": "storage-2", "trace_id": "4b69c3ea366a", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-04T11:15:00", "level": "WARN", "service": "storage", "host": "storage-2", "trace_id": "83f10bc655c7", "message": "Slow query detected: 374 ms"}
+{"timestamp": "2026-01-04T11:57:00", "level": "WARN", "service": "storage", "host": "storage-2", "trace_id": "f0a62f55734e", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-04T12:53:00", "level": "WARN", "service": "viewer", "host": "viewer-1", "trace_id": "89dbd0bee671", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-04T13:18:00", "level": "WARN", "service": "export", "host": "export-1", "trace_id": "5c4904e33531", "message": "Slow query detected: 668 ms"}
+{"timestamp": "2026-01-04T13:35:00", "level": "WARN", "service": "viewer", "host": "viewer-2", "trace_id": "81d7714fcb02", "message": "Slow query detected: 597 ms"}
+{"timestamp": "2026-01-04T13:41:00", "level": "WARN", "service": "auth", "host": "auth-2", "trace_id": "2b455c25dd30", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-04T13:48:00", "level": "WARN", "service": "export", "host": "export-1", "trace_id": "52fbb217465e", "message": "Slow query detected: 673 ms"}
+{"timestamp": "2026-01-04T13:50:00", "level": "WARN", "service": "storage", "host": "storage-2", "trace_id": "10340775e06f", "message": "Slow query detected: 393 ms"}
+{"timestamp": "2026-01-04T14:00:00", "level": "ERROR", "service": "export", "host": "export-1", "trace_id": "8bf959d52637", "message": "OutOfMemoryWarning: heap usage 94% during PDF export"}
+{"timestamp": "2026-01-04T14:02:00", "level": "ERROR", "service": "export", "host": "export-2", "trace_id": "092945554ebe", "message": "Export queue depth above threshold"}
+{"timestamp": "2026-01-04T14:03:00", "level": "ERROR", "service": "export", "host": "export-1", "trace_id": "b794c7d112d5", "message": "Export queue depth above threshold"}
+{"timestamp": "2026-01-04T14:04:00", "level": "ERROR", "service": "export", "host": "export-2", "trace_id": "957bb29a52ab", "message": "OutOfMemoryWarning: heap usage 94% during PDF export"}
+{"timestamp": "2026-01-04T14:05:00", "level": "ERROR", "service": "export", "host": "export-1", "trace_id": "0716b2aa1301", "message": "Export job timed out after 120s"}
+{"timestamp": "2026-01-04T14:06:00", "level": "ERROR", "service": "export", "host": "export-2", "trace_id": "305c115de0b8", "message": "OutOfMemoryWarning: heap usage 94% during PDF export"}
+{"timestamp": "2026-01-04T14:07:00", "level": "ERROR", "service": "export", "host": "export-1", "trace_id": "95db30a15e7f", "message": "Export queue depth above threshold"}
+{"timestamp": "2026-01-04T14:10:00", "level": "ERROR", "service": "export", "host": "export-1", "trace_id": "cea2d8ef9740", "message": "OutOfMemoryWarning: heap usage 94% during PDF export"}
+{"timestamp": "2026-01-04T14:11:00", "level": "ERROR", "service": "export", "host": "export-1", "trace_id": "84251b1fa2d5", "message": "OutOfMemoryWarning: heap usage 94% during PDF export"}
+{"timestamp": "2026-01-04T14:12:00", "level": "ERROR", "service": "export", "host": "export-1", "trace_id": "d9395bb2c31b", "message": "Export job timed out after 120s"}
+{"timestamp": "2026-01-04T14:18:00", "level": "ERROR", "service": "export", "host": "export-1", "trace_id": "e9b436fe9281", "message": "Export queue depth above threshold"}
+{"timestamp": "2026-01-04T14:19:00", "level": "ERROR", "service": "export", "host": "export-2", "trace_id": "48dd56c6a6eb", "message": "Export queue depth above threshold"}
+{"timestamp": "2026-01-04T14:20:00", "level": "ERROR", "service": "export", "host": "export-1", "trace_id": "702dfc7f53b3", "message": "OutOfMemoryWarning: heap usage 94% during PDF export"}
+{"timestamp": "2026-01-04T14:21:00", "level": "ERROR", "service": "export", "host": "export-1", "trace_id": "714b0330dc98", "message": "OutOfMemoryWarning: heap usage 94% during PDF export"}
+{"timestamp": "2026-01-04T14:22:00", "level": "ERROR", "service": "export", "host": "export-1", "trace_id": "1b380b2bf177", "message": "OutOfMemoryWarning: heap usage 94% during PDF export"}
+{"timestamp": "2026-01-04T14:23:00", "level": "ERROR", "service": "export", "host": "export-2", "trace_id": "6ffeb6c9c766", "message": "Export job timed out after 120s"}
+{"timestamp": "2026-01-04T14:25:00", "level": "ERROR", "service": "export", "host": "export-2", "trace_id": "d0fa5e58c009", "message": "OutOfMemoryWarning: heap usage 94% during PDF export"}
+{"timestamp": "2026-01-04T14:26:00", "level": "ERROR", "service": "export", "host": "export-2", "trace_id": "34dc0778a491", "message": "Export job timed out after 120s"}
+{"timestamp": "2026-01-04T14:29:00", "level": "ERROR", "service": "export", "host": "export-2", "trace_id": "348cd142c596", "message": "OutOfMemoryWarning: heap usage 94% during PDF export"}
+{"timestamp": "2026-01-04T14:30:00", "level": "ERROR", "service": "export", "host": "export-1", "trace_id": "75a04474b142", "message": "OutOfMemoryWarning: heap usage 94% during PDF export"}
+{"timestamp": "2026-01-04T14:31:00", "level": "ERROR", "service": "export", "host": "export-2", "trace_id": "50a5eb916935", "message": "Export job timed out after 120s"}
+{"timestamp": "2026-01-04T14:32:00", "level": "ERROR", "service": "export", "host": "export-1", "trace_id": "7d8a355f6bd1", "message": "OutOfMemoryWarning: heap usage 94% during PDF export"}
+{"timestamp": "2026-01-04T14:33:00", "level": "ERROR", "service": "export", "host": "export-1", "trace_id": "8eca7f4fcb5d", "message": "OutOfMemoryWarning: heap usage 94% during PDF export"}
+{"timestamp": "2026-01-04T14:36:00", "level": "ERROR", "service": "export", "host": "export-2", "trace_id": "7dcf7b12da26", "message": "Export queue depth above threshold"}
+{"timestamp": "2026-01-04T14:37:00", "level": "ERROR", "service": "export", "host": "export-1", "trace_id": "03650eeec3e6", "message": "Export job timed out after 120s"}
+{"timestamp": "2026-01-04T14:39:00", "level": "ERROR", "service": "export", "host": "export-1", "trace_id": "d6717a22ed70", "message": "Export job timed out after 120s"}
+{"timestamp": "2026-01-04T14:40:00", "level": "ERROR", "service": "export", "host": "export-2", "trace_id": "a506cd761b21", "message": "OutOfMemoryWarning: heap usage 94% during PDF export"}
+{"timestamp": "2026-01-04T14:41:00", "level": "ERROR", "service": "export", "host": "export-2", "trace_id": "df8d113aed64", "message": "OutOfMemoryWarning: heap usage 94% during PDF export"}
+{"timestamp": "2026-01-04T14:42:00", "level": "ERROR", "service": "export", "host": "export-2", "trace_id": "2c42fbd70ef9", "message": "Export queue depth above threshold"}
+{"timestamp": "2026-01-04T14:45:00", "level": "ERROR", "service": "export", "host": "export-1", "trace_id": "9a48e8be61d8", "message": "OutOfMemoryWarning: heap usage 94% during PDF export"}
+{"timestamp": "2026-01-04T14:46:00", "level": "ERROR", "service": "export", "host": "export-1", "trace_id": "005559d5073d", "message": "Export queue depth above threshold"}
+{"timestamp": "2026-01-04T14:47:00", "level": "ERROR", "service": "export", "host": "export-2", "trace_id": "f89a4fb5ec92", "message": "OutOfMemoryWarning: heap usage 94% during PDF export"}
+{"timestamp": "2026-01-04T14:48:00", "level": "ERROR", "service": "export", "host": "export-2", "trace_id": "ac1c86219d54", "message": "OutOfMemoryWarning: heap usage 94% during PDF export"}
+{"timestamp": "2026-01-04T14:51:00", "level": "ERROR", "service": "export", "host": "export-2", "trace_id": "59c988a7e86a", "message": "Export job timed out after 120s"}
+{"timestamp": "2026-01-04T14:57:00", "level": "ERROR", "service": "export", "host": "export-1", "trace_id": "fef9d222499f", "message": "Export queue depth above threshold"}
+{"timestamp": "2026-01-04T14:58:00", "level": "ERROR", "service": "export", "host": "export-1", "trace_id": "3f02c33dcab4", "message": "OutOfMemoryWarning: heap usage 94% during PDF export"}
+{"timestamp": "2026-01-04T15:01:00", "level": "WARN", "service": "storage", "host": "storage-2", "trace_id": "aea084553ed8", "message": "Slow query detected: 587 ms"}
+{"timestamp": "2026-01-04T15:02:00", "level": "ERROR", "service": "export", "host": "export-2", "trace_id": "46d0e1586e66", "message": "OutOfMemoryWarning: heap usage 94% during PDF export"}
+{"timestamp": "2026-01-04T15:03:00", "level": "ERROR", "service": "export", "host": "export-2", "trace_id": "c114ec6af33e", "message": "Export queue depth above threshold"}
+{"timestamp": "2026-01-04T15:04:00", "level": "ERROR", "service": "export", "host": "export-2", "trace_id": "44c8703fa3d9", "message": "OutOfMemoryWarning: heap usage 94% during PDF export"}
+{"timestamp": "2026-01-04T15:06:00", "level": "ERROR", "service": "export", "host": "export-1", "trace_id": "150f016caa7c", "message": "Export queue depth above threshold"}
+{"timestamp": "2026-01-04T15:07:00", "level": "ERROR", "service": "export", "host": "export-1", "trace_id": "f1cc794017ad", "message": "Export job timed out after 120s"}
+{"timestamp": "2026-01-04T15:08:00", "level": "ERROR", "service": "export", "host": "export-2", "trace_id": "6be7d266bab1", "message": "OutOfMemoryWarning: heap usage 94% during PDF export"}
+{"timestamp": "2026-01-04T15:09:00", "level": "ERROR", "service": "export", "host": "export-2", "trace_id": "137b6a500585", "message": "Export job timed out after 120s"}
+{"timestamp": "2026-01-04T15:10:00", "level": "ERROR", "service": "export", "host": "export-2", "trace_id": "edc2e177ad3e", "message": "Export queue depth above threshold"}
+{"timestamp": "2026-01-04T15:12:00", "level": "ERROR", "service": "export", "host": "export-2", "trace_id": "0259e8745fb5", "message": "OutOfMemoryWarning: heap usage 94% during PDF export"}
+{"timestamp": "2026-01-04T15:13:00", "level": "ERROR", "service": "export", "host": "export-1", "trace_id": "88436dab3b0f", "message": "Export job timed out after 120s"}
+{"timestamp": "2026-01-04T15:14:00", "level": "ERROR", "service": "export", "host": "export-1", "trace_id": "ca42f8361e92", "message": "Export job timed out after 120s"}
+{"timestamp": "2026-01-04T15:15:00", "level": "ERROR", "service": "export", "host": "export-1", "trace_id": "7daf4d74f0c8", "message": "Export job timed out after 120s"}
+{"timestamp": "2026-01-04T15:18:00", "level": "ERROR", "service": "export", "host": "export-2", "trace_id": "c8cc2b0551ff", "message": "OutOfMemoryWarning: heap usage 94% during PDF export"}
+{"timestamp": "2026-01-04T15:19:00", "level": "ERROR", "service": "export", "host": "export-2", "trace_id": "6ec36a65bcda", "message": "OutOfMemoryWarning: heap usage 94% during PDF export"}
+{"timestamp": "2026-01-04T15:20:00", "level": "ERROR", "service": "export", "host": "export-2", "trace_id": "9c2c05f75dce", "message": "OutOfMemoryWarning: heap usage 94% during PDF export"}
+{"timestamp": "2026-01-04T15:21:00", "level": "ERROR", "service": "export", "host": "export-2", "trace_id": "95277de52a3f", "message": "OutOfMemoryWarning: heap usage 94% during PDF export"}
+{"timestamp": "2026-01-04T15:22:00", "level": "ERROR", "service": "export", "host": "export-1", "trace_id": "7a5f1578bd1f", "message": "Export job timed out after 120s"}
+{"timestamp": "2026-01-04T15:23:00", "level": "ERROR", "service": "export", "host": "export-2", "trace_id": "e8927b837989", "message": "Export queue depth above threshold"}
+{"timestamp": "2026-01-04T15:24:00", "level": "ERROR", "service": "export", "host": "export-1", "trace_id": "9dc69b0b0277", "message": "OutOfMemoryWarning: heap usage 94% during PDF export"}
+{"timestamp": "2026-01-04T15:27:00", "level": "ERROR", "service": "export", "host": "export-2", "trace_id": "535acb4dfc51", "message": "Export job timed out after 120s"}
+{"timestamp": "2026-01-04T15:29:00", "level": "ERROR", "service": "export", "host": "export-1", "trace_id": "812d2d9b451e", "message": "Export job timed out after 120s"}
+{"timestamp": "2026-01-04T15:32:00", "level": "WARN", "service": "storage", "host": "storage-1", "trace_id": "894a53899a73", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-04T15:50:00", "level": "WARN", "service": "viewer", "host": "viewer-1", "trace_id": "194be47540f6", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-04T16:39:00", "level": "WARN", "service": "export", "host": "export-1", "trace_id": "884445ed48fd", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-04T16:45:00", "level": "WARN", "service": "storage", "host": "storage-2", "trace_id": "b70ea19d255f", "message": "Slow query detected: 83 ms"}
+{"timestamp": "2026-01-04T17:16:00", "level": "WARN", "service": "viewer", "host": "viewer-1", "trace_id": "5c97a315a7e4", "message": "Slow query detected: 680 ms"}
+{"timestamp": "2026-01-04T17:33:00", "level": "WARN", "service": "viewer", "host": "viewer-1", "trace_id": "1b289b1474f3", "message": "Slow query detected: 91 ms"}
+{"timestamp": "2026-01-04T17:52:00", "level": "WARN", "service": "storage", "host": "storage-2", "trace_id": "98039b4868ff", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-04T19:24:00", "level": "WARN", "service": "auth", "host": "auth-2", "trace_id": "32b52d23714b", "message": "Slow query detected: 323 ms"}
+{"timestamp": "2026-01-04T20:05:00", "level": "WARN", "service": "storage", "host": "storage-1", "trace_id": "c560311e6eac", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-04T21:32:00", "level": "WARN", "service": "storage", "host": "storage-1", "trace_id": "dabd209cb82a", "message": "Slow query detected: 529 ms"}
+{"timestamp": "2026-01-04T22:22:00", "level": "WARN", "service": "export", "host": "export-1", "trace_id": "b353aa03e73a", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-04T22:51:00", "level": "WARN", "service": "storage", "host": "storage-1", "trace_id": "abb1b5fa29c3", "message": "Slow query detected: 452 ms"}
+{"timestamp": "2026-01-04T23:01:00", "level": "WARN", "service": "export", "host": "export-1", "trace_id": "54094cffc046", "message": "Slow query detected: 51 ms"}
+{"timestamp": "2026-01-04T23:18:00", "level": "WARN", "service": "export", "host": "export-1", "trace_id": "ea8baa414ea4", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-04T23:32:00", "level": "WARN", "service": "export", "host": "export-2", "trace_id": "6afcd87c8e3f", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-05T03:01:00", "level": "WARN", "service": "auth", "host": "auth-2", "trace_id": "9b3d826fa95d", "message": "Slow query detected: 545 ms"}
+{"timestamp": "2026-01-05T03:36:00", "level": "WARN", "service": "export", "host": "export-2", "trace_id": "d347d30ff388", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-05T04:46:00", "level": "WARN", "service": "viewer", "host": "viewer-1", "trace_id": "a547757db8e5", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-05T05:11:00", "level": "WARN", "service": "viewer", "host": "viewer-2", "trace_id": "1d9d1578837b", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-05T05:49:00", "level": "WARN", "service": "viewer", "host": "viewer-2", "trace_id": "8e4ffc4fc23f", "message": "Slow query detected: 76 ms"}
+{"timestamp": "2026-01-05T06:09:00", "level": "WARN", "service": "viewer", "host": "viewer-1", "trace_id": "099c24c53dac", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-05T07:50:00", "level": "WARN", "service": "viewer", "host": "viewer-1", "trace_id": "fc78f00f68e0", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-05T07:57:00", "level": "WARN", "service": "viewer", "host": "viewer-2", "trace_id": "983e5355dfc3", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-05T08:59:00", "level": "WARN", "service": "storage", "host": "storage-1", "trace_id": "df04acd9930a", "message": "Slow query detected: 493 ms"}
+{"timestamp": "2026-01-05T09:01:00", "level": "WARN", "service": "storage", "host": "storage-2", "trace_id": "55f53ffff65c", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-05T09:14:00", "level": "WARN", "service": "auth", "host": "auth-2", "trace_id": "29262fc59741", "message": "Slow query detected: 516 ms"}
+{"timestamp": "2026-01-05T09:56:00", "level": "WARN", "service": "auth", "host": "auth-2", "trace_id": "5fd112899769", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-05T11:16:00", "level": "WARN", "service": "viewer", "host": "viewer-1", "trace_id": "e2409b37525b", "message": "Slow query detected: 628 ms"}
+{"timestamp": "2026-01-05T11:39:00", "level": "WARN", "service": "auth", "host": "auth-2", "trace_id": "03595b10028b", "message": "Slow query detected: 101 ms"}
+{"timestamp": "2026-01-05T11:43:00", "level": "WARN", "service": "storage", "host": "storage-1", "trace_id": "cd302ca682e6", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-05T16:22:00", "level": "WARN", "service": "storage", "host": "storage-1", "trace_id": "d60756ad2ddb", "message": "Slow query detected: 860 ms"}
+{"timestamp": "2026-01-05T16:30:00", "level": "WARN", "service": "viewer", "host": "viewer-2", "trace_id": "0c3403e2d10b", "message": "Slow query detected: 563 ms"}
+{"timestamp": "2026-01-05T17:03:00", "level": "WARN", "service": "storage", "host": "storage-2", "trace_id": "c923607852b3", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-05T18:21:00", "level": "WARN", "service": "auth", "host": "auth-2", "trace_id": "72c9493321f7", "message": "Slow query detected: 554 ms"}
+{"timestamp": "2026-01-05T19:24:00", "level": "WARN", "service": "viewer", "host": "viewer-1", "trace_id": "7d14258f5bcd", "message": "Slow query detected: 545 ms"}
+{"timestamp": "2026-01-05T21:43:00", "level": "WARN", "service": "storage", "host": "storage-2", "trace_id": "544a9a695555", "message": "Slow query detected: 130 ms"}
+{"timestamp": "2026-01-05T22:50:00", "level": "WARN", "service": "export", "host": "export-2", "trace_id": "5062a8dd509a", "message": "Slow query detected: 218 ms"}
+{"timestamp": "2026-01-05T22:50:00", "level": "WARN", "service": "auth", "host": "auth-1", "trace_id": "2603bfd1d5ed", "message": "Slow query detected: 889 ms"}
+{"timestamp": "2026-01-05T23:29:00", "level": "WARN", "service": "export", "host": "export-2", "trace_id": "1ed867d88edb", "message": "Slow query detected: 83 ms"}
+{"timestamp": "2026-01-06T01:27:00", "level": "WARN", "service": "auth", "host": "auth-1", "trace_id": "6e9ec4e9bebb", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-06T02:39:00", "level": "WARN", "service": "export", "host": "export-1", "trace_id": "e4c8d782ff09", "message": "Slow query detected: 318 ms"}
+{"timestamp": "2026-01-06T04:06:00", "level": "WARN", "service": "auth", "host": "auth-1", "trace_id": "65ca82b2ae29", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-06T04:58:00", "level": "WARN", "service": "export", "host": "export-1", "trace_id": "de96c41a3692", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-06T05:08:00", "level": "WARN", "service": "viewer", "host": "viewer-1", "trace_id": "d38d56ca9087", "message": "Slow query detected: 896 ms"}
+{"timestamp": "2026-01-06T05:17:00", "level": "WARN", "service": "storage", "host": "storage-2", "trace_id": "38e0ef4d843b", "message": "Slow query detected: 60 ms"}
+{"timestamp": "2026-01-06T06:43:00", "level": "WARN", "service": "auth", "host": "auth-1", "trace_id": "e36f02149cd7", "message": "Slow query detected: 50 ms"}
+{"timestamp": "2026-01-06T06:47:00", "level": "WARN", "service": "viewer", "host": "viewer-1", "trace_id": "478330d533fc", "message": "Slow query detected: 515 ms"}
+{"timestamp": "2026-01-06T06:51:00", "level": "WARN", "service": "storage", "host": "storage-2", "trace_id": "e6cda8b74209", "message": "Slow query detected: 335 ms"}
+{"timestamp": "2026-01-06T07:40:00", "level": "WARN", "service": "export", "host": "export-1", "trace_id": "7d95b963c2ae", "message": "Slow query detected: 379 ms"}
+{"timestamp": "2026-01-06T08:53:00", "level": "WARN", "service": "auth", "host": "auth-1", "trace_id": "c352eb223d9a", "message": "Slow query detected: 321 ms"}
+{"timestamp": "2026-01-06T09:53:00", "level": "WARN", "service": "auth", "host": "auth-2", "trace_id": "a79ebf1ea4b5", "message": "Slow query detected: 468 ms"}
+{"timestamp": "2026-01-06T10:09:00", "level": "WARN", "service": "viewer", "host": "viewer-2", "trace_id": "1c588f787022", "message": "Slow query detected: 568 ms"}
+{"timestamp": "2026-01-06T10:09:00", "level": "WARN", "service": "auth", "host": "auth-1", "trace_id": "ffc68977bf9b", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-06T10:49:00", "level": "WARN", "service": "viewer", "host": "viewer-1", "trace_id": "3f78de18b05e", "message": "Slow query detected: 334 ms"}
+{"timestamp": "2026-01-06T11:04:00", "level": "WARN", "service": "export", "host": "export-2", "trace_id": "1c313ce73e75", "message": "Slow query detected: 216 ms"}
+{"timestamp": "2026-01-06T11:20:00", "level": "WARN", "service": "export", "host": "export-1", "trace_id": "34c58bae97f0", "message": "Slow query detected: 203 ms"}
+{"timestamp": "2026-01-06T12:01:00", "level": "WARN", "service": "viewer", "host": "viewer-1", "trace_id": "cad5525014f4", "message": "Slow query detected: 71 ms"}
+{"timestamp": "2026-01-06T12:06:00", "level": "WARN", "service": "viewer", "host": "viewer-2", "trace_id": "8c7aa5871c98", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-06T12:53:00", "level": "WARN", "service": "export", "host": "export-1", "trace_id": "74dbc6c67751", "message": "Slow query detected: 152 ms"}
+{"timestamp": "2026-01-06T12:57:00", "level": "WARN", "service": "storage", "host": "storage-2", "trace_id": "3e2127d58254", "message": "Slow query detected: 675 ms"}
+{"timestamp": "2026-01-06T13:10:00", "level": "WARN", "service": "export", "host": "export-1", "trace_id": "45e452f769cb", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-06T13:39:00", "level": "WARN", "service": "viewer", "host": "viewer-2", "trace_id": "dee5e499e3b1", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-06T15:42:00", "level": "WARN", "service": "storage", "host": "storage-1", "trace_id": "802675953898", "message": "Slow query detected: 263 ms"}
+{"timestamp": "2026-01-06T15:55:00", "level": "WARN", "service": "auth", "host": "auth-1", "trace_id": "3ea7599c0e4a", "message": "Slow query detected: 592 ms"}
+{"timestamp": "2026-01-06T16:08:00", "level": "WARN", "service": "auth", "host": "auth-2", "trace_id": "325a5e94e33b", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-06T16:21:00", "level": "WARN", "service": "storage", "host": "storage-2", "trace_id": "3afbce7e0a75", "message": "Slow query detected: 663 ms"}
+{"timestamp": "2026-01-06T16:51:00", "level": "WARN", "service": "export", "host": "export-2", "trace_id": "357166efef9a", "message": "Slow query detected: 760 ms"}
+{"timestamp": "2026-01-06T16:56:00", "level": "WARN", "service": "auth", "host": "auth-2", "trace_id": "627387770d20", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-06T16:58:00", "level": "WARN", "service": "export", "host": "export-1", "trace_id": "254c7700580d", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-06T19:59:00", "level": "WARN", "service": "export", "host": "export-2", "trace_id": "3758ab2f1def", "message": "Slow query detected: 884 ms"}
+{"timestamp": "2026-01-06T20:22:00", "level": "WARN", "service": "viewer", "host": "viewer-1", "trace_id": "4da45a7ec559", "message": "Slow query detected: 713 ms"}
+{"timestamp": "2026-01-06T20:29:00", "level": "WARN", "service": "storage", "host": "storage-1", "trace_id": "f51212449416", "message": "Slow query detected: 339 ms"}
+{"timestamp": "2026-01-06T21:57:00", "level": "WARN", "service": "export", "host": "export-2", "trace_id": "d7fcafcd857d", "message": "Slow query detected: 294 ms"}
+{"timestamp": "2026-01-06T22:10:00", "level": "WARN", "service": "auth", "host": "auth-1", "trace_id": "a80e00ba1875", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-06T22:24:00", "level": "WARN", "service": "viewer", "host": "viewer-2", "trace_id": "27c6f1dce8d0", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-07T00:00:00", "level": "WARN", "service": "storage", "host": "storage-2", "trace_id": "62f6cdd3f5ab", "message": "Slow query detected: 713 ms"}
+{"timestamp": "2026-01-07T00:37:00", "level": "WARN", "service": "storage", "host": "storage-2", "trace_id": "d074ebad6bcf", "message": "Slow query detected: 123 ms"}
+{"timestamp": "2026-01-07T01:04:00", "level": "WARN", "service": "auth", "host": "auth-2", "trace_id": "85847344c9f1", "message": "Slow query detected: 416 ms"}
+{"timestamp": "2026-01-07T01:33:00", "level": "WARN", "service": "auth", "host": "auth-1", "trace_id": "05c899a976bf", "message": "Slow query detected: 361 ms"}
+{"timestamp": "2026-01-07T01:48:00", "level": "WARN", "service": "auth", "host": "auth-2", "trace_id": "b63c9bcc00e4", "message": "Slow query detected: 768 ms"}
+{"timestamp": "2026-01-07T02:02:00", "level": "WARN", "service": "export", "host": "export-2", "trace_id": "4a4384aedd96", "message": "Slow query detected: 154 ms"}
+{"timestamp": "2026-01-07T03:04:00", "level": "WARN", "service": "export", "host": "export-1", "trace_id": "333e4f1cb326", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-07T03:11:00", "level": "WARN", "service": "storage", "host": "storage-1", "trace_id": "c3db27cf2f27", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-07T05:20:00", "level": "WARN", "service": "auth", "host": "auth-1", "trace_id": "50490f5e8951", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-07T06:57:00", "level": "WARN", "service": "viewer", "host": "viewer-1", "trace_id": "9515fb35bfcb", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-07T07:09:00", "level": "WARN", "service": "export", "host": "export-1", "trace_id": "76c5835070d9", "message": "Slow query detected: 151 ms"}
+{"timestamp": "2026-01-07T09:25:00", "level": "WARN", "service": "auth", "host": "auth-2", "trace_id": "d68ad62303e4", "message": "Slow query detected: 290 ms"}
+{"timestamp": "2026-01-07T10:36:00", "level": "WARN", "service": "auth", "host": "auth-1", "trace_id": "32cf9879f146", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-07T10:49:00", "level": "WARN", "service": "export", "host": "export-1", "trace_id": "20f834d6a2ae", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-07T11:14:00", "level": "WARN", "service": "auth", "host": "auth-2", "trace_id": "e943038dea49", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-07T11:44:00", "level": "WARN", "service": "storage", "host": "storage-1", "trace_id": "2544e6bcff0d", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-07T11:58:00", "level": "WARN", "service": "auth", "host": "auth-1", "trace_id": "2b7e99c0c6fc", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-07T13:34:00", "level": "WARN", "service": "export", "host": "export-2", "trace_id": "46f907ea970e", "message": "Slow query detected: 801 ms"}
+{"timestamp": "2026-01-07T13:53:00", "level": "WARN", "service": "viewer", "host": "viewer-1", "trace_id": "c88d190d4dc7", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-07T14:27:00", "level": "WARN", "service": "viewer", "host": "viewer-1", "trace_id": "9d59398d06ad", "message": "Slow query detected: 664 ms"}
+{"timestamp": "2026-01-07T14:40:00", "level": "WARN", "service": "auth", "host": "auth-1", "trace_id": "50dedab676df", "message": "Slow query detected: 411 ms"}
+{"timestamp": "2026-01-07T15:13:00", "level": "WARN", "service": "export", "host": "export-2", "trace_id": "59aa7578a8e1", "message": "Slow query detected: 461 ms"}
+{"timestamp": "2026-01-07T15:39:00", "level": "WARN", "service": "viewer", "host": "viewer-2", "trace_id": "d5ec0a893045", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-07T16:36:00", "level": "WARN", "service": "storage", "host": "storage-1", "trace_id": "70ea8e9fd093", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-07T17:37:00", "level": "WARN", "service": "storage", "host": "storage-1", "trace_id": "3c5ce88916e7", "message": "Slow query detected: 708 ms"}
+{"timestamp": "2026-01-07T18:26:00", "level": "WARN", "service": "auth", "host": "auth-2", "trace_id": "518f8bc6aa5f", "message": "Slow query detected: 502 ms"}
+{"timestamp": "2026-01-07T19:26:00", "level": "WARN", "service": "auth", "host": "auth-2", "trace_id": "c38ffe2b339c", "message": "Slow query detected: 648 ms"}
+{"timestamp": "2026-01-07T21:40:00", "level": "WARN", "service": "export", "host": "export-1", "trace_id": "f2d00a90f912", "message": "Slow query detected: 401 ms"}
+{"timestamp": "2026-01-07T22:49:00", "level": "WARN", "service": "export", "host": "export-1", "trace_id": "30cfe11f6613", "message": "Slow query detected: 748 ms"}
+{"timestamp": "2026-01-07T23:43:00", "level": "WARN", "service": "viewer", "host": "viewer-1", "trace_id": "1aeb7f07c61b", "message": "Slow query detected: 338 ms"}
+{"timestamp": "2026-01-08T01:19:00", "level": "WARN", "service": "viewer", "host": "viewer-2", "trace_id": "e695418d137a", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-08T01:30:00", "level": "WARN", "service": "auth", "host": "auth-2", "trace_id": "073fc6388e1e", "message": "Slow query detected: 77 ms"}
+{"timestamp": "2026-01-08T02:28:00", "level": "WARN", "service": "viewer", "host": "viewer-2", "trace_id": "20605a1cd038", "message": "Slow query detected: 285 ms"}
+{"timestamp": "2026-01-08T02:56:00", "level": "WARN", "service": "storage", "host": "storage-2", "trace_id": "ac6c8799f915", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-08T03:53:00", "level": "WARN", "service": "storage", "host": "storage-1", "trace_id": "06aee2b126f8", "message": "Slow query detected: 430 ms"}
+{"timestamp": "2026-01-08T05:33:00", "level": "WARN", "service": "viewer", "host": "viewer-2", "trace_id": "a1500012cf5a", "message": "Slow query detected: 246 ms"}
+{"timestamp": "2026-01-08T06:19:00", "level": "WARN", "service": "auth", "host": "auth-2", "trace_id": "e25088b7c53b", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-08T06:43:00", "level": "WARN", "service": "export", "host": "export-2", "trace_id": "85227d2fc50d", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-08T06:58:00", "level": "WARN", "service": "export", "host": "export-1", "trace_id": "cd79acf441ea", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-08T07:06:00", "level": "WARN", "service": "export", "host": "export-1", "trace_id": "cbc6b477c471", "message": "Slow query detected: 265 ms"}
+{"timestamp": "2026-01-08T07:32:00", "level": "WARN", "service": "export", "host": "export-2", "trace_id": "36d250fa075a", "message": "Slow query detected: 689 ms"}
+{"timestamp": "2026-01-08T07:51:00", "level": "WARN", "service": "export", "host": "export-2", "trace_id": "5e70aa671fb8", "message": "Slow query detected: 496 ms"}
+{"timestamp": "2026-01-08T07:54:00", "level": "WARN", "service": "auth", "host": "auth-1", "trace_id": "29a4f2ec944c", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-08T07:59:00", "level": "WARN", "service": "storage", "host": "storage-1", "trace_id": "4bbc00d55ddb", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-08T08:37:00", "level": "WARN", "service": "storage", "host": "storage-1", "trace_id": "f0bee9f959a8", "message": "Slow query detected: 893 ms"}
+{"timestamp": "2026-01-08T08:44:00", "level": "WARN", "service": "auth", "host": "auth-2", "trace_id": "2348107fc11c", "message": "Slow query detected: 300 ms"}
+{"timestamp": "2026-01-08T09:00:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "98e7de2f5591", "message": "Viewer process crashed, restarting"}
+{"timestamp": "2026-01-08T09:02:00", "level": "ERROR", "service": "viewer", "host": "viewer-2", "trace_id": "fd1b4d1b20ca", "message": "Unhandled exception while opening study"}
+{"timestamp": "2026-01-08T09:04:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "4de0dd4dfa25", "message": "Viewer process crashed, restarting"}
+{"timestamp": "2026-01-08T09:07:00", "level": "ERROR", "service": "viewer", "host": "viewer-2", "trace_id": "7e3971ad1789", "message": "Unhandled exception while opening study"}
+{"timestamp": "2026-01-08T09:08:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "4924d66fe49c", "message": "Unhandled exception while opening study"}
+{"timestamp": "2026-01-08T09:11:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "0a69d691686c", "message": "Viewer process crashed, restarting"}
+{"timestamp": "2026-01-08T09:12:00", "level": "ERROR", "service": "viewer", "host": "viewer-2", "trace_id": "d448d74cfbff", "message": "NullPointerException in SliceRenderer.render()"}
+{"timestamp": "2026-01-08T09:13:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "4581f1d25a35", "message": "Viewer process crashed, restarting"}
+{"timestamp": "2026-01-08T09:15:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "4d5171339e47", "message": "Unhandled exception while opening study"}
+{"timestamp": "2026-01-08T09:16:00", "level": "ERROR", "service": "viewer", "host": "viewer-2", "trace_id": "27f539c38bcd", "message": "Unhandled exception while opening study"}
+{"timestamp": "2026-01-08T09:17:00", "level": "WARN", "service": "export", "host": "export-2", "trace_id": "25855773a40f", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-08T09:17:00", "level": "ERROR", "service": "viewer", "host": "viewer-2", "trace_id": "1e93ceb724b8", "message": "Unhandled exception while opening study"}
+{"timestamp": "2026-01-08T09:18:00", "level": "ERROR", "service": "viewer", "host": "viewer-2", "trace_id": "9e33115cfb96", "message": "NullPointerException in SliceRenderer.render()"}
+{"timestamp": "2026-01-08T09:19:00", "level": "ERROR", "service": "viewer", "host": "viewer-2", "trace_id": "0c56031468b0", "message": "NullPointerException in SliceRenderer.render()"}
+{"timestamp": "2026-01-08T09:20:00", "level": "ERROR", "service": "viewer", "host": "viewer-2", "trace_id": "cd88e8ba2951", "message": "Viewer process crashed, restarting"}
+{"timestamp": "2026-01-08T09:21:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "a92d0aa177b7", "message": "Viewer process crashed, restarting"}
+{"timestamp": "2026-01-08T09:24:00", "level": "ERROR", "service": "viewer", "host": "viewer-2", "trace_id": "337f84164ccf", "message": "Unhandled exception while opening study"}
+{"timestamp": "2026-01-08T09:25:00", "level": "ERROR", "service": "viewer", "host": "viewer-2", "trace_id": "9d9e95ac4325", "message": "Unhandled exception while opening study"}
+{"timestamp": "2026-01-08T09:28:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "c977e50f52eb", "message": "NullPointerException in SliceRenderer.render()"}
+{"timestamp": "2026-01-08T09:29:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "f087aae2d059", "message": "Viewer process crashed, restarting"}
+{"timestamp": "2026-01-08T09:32:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "06e712e741a0", "message": "NullPointerException in SliceRenderer.render()"}
+{"timestamp": "2026-01-08T09:34:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "e1fb9122059e", "message": "NullPointerException in SliceRenderer.render()"}
+{"timestamp": "2026-01-08T09:38:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "7584695a90d0", "message": "Viewer process crashed, restarting"}
+{"timestamp": "2026-01-08T09:40:00", "level": "ERROR", "service": "viewer", "host": "viewer-2", "trace_id": "eff97c46956c", "message": "Unhandled exception while opening study"}
+{"timestamp": "2026-01-08T09:41:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "b00f0e4f4d5d", "message": "Viewer process crashed, restarting"}
+{"timestamp": "2026-01-08T09:43:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "00ea3b0a52f1", "message": "NullPointerException in SliceRenderer.render()"}
+{"timestamp": "2026-01-08T10:06:00", "level": "WARN", "service": "export", "host": "export-2", "trace_id": "9c69f206ee16", "message": "Slow query detected: 398 ms"}
+{"timestamp": "2026-01-08T10:32:00", "level": "WARN", "service": "storage", "host": "storage-1", "trace_id": "487e4ae4f084", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-08T10:47:00", "level": "WARN", "service": "viewer", "host": "viewer-2", "trace_id": "520ba8ab4440", "message": "Slow query detected: 230 ms"}
+{"timestamp": "2026-01-08T11:06:00", "level": "WARN", "service": "auth", "host": "auth-2", "trace_id": "961f18edb490", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-08T11:12:00", "level": "WARN", "service": "viewer", "host": "viewer-2", "trace_id": "e603e228b46e", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-08T11:56:00", "level": "WARN", "service": "storage", "host": "storage-1", "trace_id": "8d7e464a9e09", "message": "Slow query detected: 92 ms"}
+{"timestamp": "2026-01-08T14:15:00", "level": "WARN", "service": "viewer", "host": "viewer-2", "trace_id": "632f548705e1", "message": "Slow query detected: 283 ms"}
+{"timestamp": "2026-01-08T14:26:00", "level": "WARN", "service": "storage", "host": "storage-2", "trace_id": "de74c4fde40d", "message": "Slow query detected: 409 ms"}
+{"timestamp": "2026-01-08T15:33:00", "level": "WARN", "service": "export", "host": "export-2", "trace_id": "94cc29780a8f", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-08T15:34:00", "level": "WARN", "service": "auth", "host": "auth-2", "trace_id": "fb10c0203545", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-08T15:50:00", "level": "WARN", "service": "storage", "host": "storage-1", "trace_id": "0ed579c7d756", "message": "Slow query detected: 491 ms"}
+{"timestamp": "2026-01-08T15:59:00", "level": "WARN", "service": "auth", "host": "auth-2", "trace_id": "fb8e480ffddf", "message": "Slow query detected: 860 ms"}
+{"timestamp": "2026-01-08T16:31:00", "level": "WARN", "service": "viewer", "host": "viewer-2", "trace_id": "0cd0054d9860", "message": "Slow query detected: 674 ms"}
+{"timestamp": "2026-01-08T16:55:00", "level": "WARN", "service": "export", "host": "export-1", "trace_id": "cca77f9a3e14", "message": "Slow query detected: 701 ms"}
+{"timestamp": "2026-01-08T17:48:00", "level": "WARN", "service": "viewer", "host": "viewer-2", "trace_id": "d63c3f9a32a3", "message": "Slow query detected: 103 ms"}
+{"timestamp": "2026-01-08T18:33:00", "level": "WARN", "service": "export", "host": "export-1", "trace_id": "db67567e31d3", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-08T20:12:00", "level": "WARN", "service": "viewer", "host": "viewer-2", "trace_id": "d0d464bf6315", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-08T21:35:00", "level": "WARN", "service": "storage", "host": "storage-1", "trace_id": "2698ddd3469b", "message": "Slow query detected: 716 ms"}
+{"timestamp": "2026-01-08T21:53:00", "level": "WARN", "service": "viewer", "host": "viewer-1", "trace_id": "a2eabbbeaf00", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-08T22:23:00", "level": "WARN", "service": "storage", "host": "storage-1", "trace_id": "0cb3617f982c", "message": "Slow query detected: 719 ms"}
+{"timestamp": "2026-01-08T22:43:00", "level": "WARN", "service": "auth", "host": "auth-2", "trace_id": "8b7d20f26ab6", "message": "Slow query detected: 542 ms"}
+{"timestamp": "2026-01-08T22:44:00", "level": "WARN", "service": "export", "host": "export-2", "trace_id": "efad8495146c", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-08T23:06:00", "level": "WARN", "service": "export", "host": "export-1", "trace_id": "fac851922a3b", "message": "Slow query detected: 226 ms"}
+{"timestamp": "2026-01-08T23:27:00", "level": "WARN", "service": "viewer", "host": "viewer-1", "trace_id": "00fe8d313f58", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-09T01:20:00", "level": "WARN", "service": "viewer", "host": "viewer-2", "trace_id": "45d26fdc75aa", "message": "Slow query detected: 91 ms"}
+{"timestamp": "2026-01-09T02:11:00", "level": "WARN", "service": "viewer", "host": "viewer-2", "trace_id": "b9131a2ba660", "message": "Slow query detected: 693 ms"}
+{"timestamp": "2026-01-09T04:06:00", "level": "WARN", "service": "viewer", "host": "viewer-2", "trace_id": "5b601f14f72e", "message": "Slow query detected: 633 ms"}
+{"timestamp": "2026-01-09T04:28:00", "level": "WARN", "service": "viewer", "host": "viewer-2", "trace_id": "22f3c8f57cdd", "message": "Slow query detected: 482 ms"}
+{"timestamp": "2026-01-09T05:48:00", "level": "WARN", "service": "viewer", "host": "viewer-1", "trace_id": "604a525e544f", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-09T06:57:00", "level": "WARN", "service": "viewer", "host": "viewer-2", "trace_id": "7330197d3fcc", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-09T07:19:00", "level": "WARN", "service": "export", "host": "export-2", "trace_id": "f912a0f8ee8a", "message": "Slow query detected: 171 ms"}
+{"timestamp": "2026-01-09T08:20:00", "level": "WARN", "service": "storage", "host": "storage-1", "trace_id": "c7d44704f973", "message": "Slow query detected: 591 ms"}
+{"timestamp": "2026-01-09T08:58:00", "level": "WARN", "service": "export", "host": "export-1", "trace_id": "5eb9818bde26", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-09T09:52:00", "level": "WARN", "service": "export", "host": "export-2", "trace_id": "483c8d57b2c9", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-09T10:15:00", "level": "WARN", "service": "export", "host": "export-2", "trace_id": "30a1473da9c6", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-09T10:33:00", "level": "WARN", "service": "storage", "host": "storage-1", "trace_id": "736a3573be2d", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-09T11:17:00", "level": "WARN", "service": "storage", "host": "storage-2", "trace_id": "69e52642027b", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-09T12:09:00", "level": "WARN", "service": "viewer", "host": "viewer-1", "trace_id": "c4ab1f026357", "message": "Slow query detected: 141 ms"}
+{"timestamp": "2026-01-09T12:15:00", "level": "WARN", "service": "viewer", "host": "viewer-1", "trace_id": "0c4609a7dd86", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-09T12:39:00", "level": "WARN", "service": "auth", "host": "auth-1", "trace_id": "433b25d3f9af", "message": "Slow query detected: 552 ms"}
+{"timestamp": "2026-01-09T13:44:00", "level": "WARN", "service": "auth", "host": "auth-1", "trace_id": "a0b63dc4061c", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-09T13:53:00", "level": "WARN", "service": "storage", "host": "storage-1", "trace_id": "bfae3514e0fb", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-09T14:09:00", "level": "WARN", "service": "auth", "host": "auth-2", "trace_id": "90f216912a81", "message": "Slow query detected: 379 ms"}
+{"timestamp": "2026-01-09T14:32:00", "level": "WARN", "service": "viewer", "host": "viewer-2", "trace_id": "2f06e0071e62", "message": "Slow query detected: 169 ms"}
+{"timestamp": "2026-01-09T14:36:00", "level": "WARN", "service": "storage", "host": "storage-1", "trace_id": "a2bed9ecbbb1", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-09T18:49:00", "level": "WARN", "service": "auth", "host": "auth-1", "trace_id": "074c701472ed", "message": "Slow query detected: 121 ms"}
+{"timestamp": "2026-01-09T19:14:00", "level": "WARN", "service": "export", "host": "export-1", "trace_id": "89b86a311fae", "message": "Slow query detected: 312 ms"}
+{"timestamp": "2026-01-09T20:25:00", "level": "WARN", "service": "storage", "host": "storage-1", "trace_id": "58b048c94bd0", "message": "Slow query detected: 325 ms"}
+{"timestamp": "2026-01-09T20:33:00", "level": "WARN", "service": "viewer", "host": "viewer-1", "trace_id": "9039e7380681", "message": "Slow query detected: 292 ms"}
+{"timestamp": "2026-01-09T20:47:00", "level": "WARN", "service": "storage", "host": "storage-2", "trace_id": "0e8209c72cef", "message": "Slow query detected: 166 ms"}
+{"timestamp": "2026-01-09T21:25:00", "level": "WARN", "service": "export", "host": "export-2", "trace_id": "f3e85cab6af7", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-09T21:38:00", "level": "WARN", "service": "viewer", "host": "viewer-2", "trace_id": "61be20760338", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-09T22:09:00", "level": "WARN", "service": "auth", "host": "auth-2", "trace_id": "c1cc474b90ad", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-09T22:27:00", "level": "WARN", "service": "auth", "host": "auth-1", "trace_id": "f84c914cbb51", "message": "Slow query detected: 328 ms"}
+{"timestamp": "2026-01-09T22:42:00", "level": "WARN", "service": "export", "host": "export-1", "trace_id": "693de04a4e09", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-09T22:45:00", "level": "WARN", "service": "viewer", "host": "viewer-2", "trace_id": "aa95b9543f5f", "message": "Slow query detected: 497 ms"}
+{"timestamp": "2026-01-10T00:21:00", "level": "WARN", "service": "storage", "host": "storage-2", "trace_id": "89a245272439", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-10T00:25:00", "level": "WARN", "service": "viewer", "host": "viewer-2", "trace_id": "a47e0152d24c", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-10T02:00:00", "level": "ERROR", "service": "storage", "host": "storage-2", "trace_id": "71a339d3f45c", "message": "Disk usage 98% on /data"}
+{"timestamp": "2026-01-10T02:02:00", "level": "ERROR", "service": "storage", "host": "storage-2", "trace_id": "1514f7e6df12", "message": "Write failed: no space left on device"}
+{"timestamp": "2026-01-10T02:06:00", "level": "ERROR", "service": "storage", "host": "storage-2", "trace_id": "259910937702", "message": "Write failed: no space left on device"}
+{"timestamp": "2026-01-10T02:07:00", "level": "ERROR", "service": "storage", "host": "storage-2", "trace_id": "39247052cb5b", "message": "Disk usage 98% on /data"}
+{"timestamp": "2026-01-10T02:12:00", "level": "ERROR", "service": "storage", "host": "storage-2", "trace_id": "4a5a82b07983", "message": "Write failed: no space left on device"}
+{"timestamp": "2026-01-10T02:14:00", "level": "ERROR", "service": "storage", "host": "storage-2", "trace_id": "173dd7f10f2b", "message": "Disk usage 98% on /data"}
+{"timestamp": "2026-01-10T02:15:00", "level": "ERROR", "service": "storage", "host": "storage-2", "trace_id": "d581cf7acfad", "message": "Disk usage 98% on /data"}
+{"timestamp": "2026-01-10T02:16:00", "level": "ERROR", "service": "storage", "host": "storage-2", "trace_id": "a874e4cf502f", "message": "Write failed: no space left on device"}
+{"timestamp": "2026-01-10T02:17:00", "level": "ERROR", "service": "storage", "host": "storage-2", "trace_id": "7e23ceaa3f87", "message": "Write failed: no space left on device"}
+{"timestamp": "2026-01-10T02:20:00", "level": "ERROR", "service": "storage", "host": "storage-2", "trace_id": "11a7b32ff6ee", "message": "Object upload failed, retrying"}
+{"timestamp": "2026-01-10T02:21:00", "level": "ERROR", "service": "storage", "host": "storage-2", "trace_id": "9a09ec0d5b58", "message": "Write failed: no space left on device"}
+{"timestamp": "2026-01-10T02:22:00", "level": "ERROR", "service": "storage", "host": "storage-2", "trace_id": "1d23ead2db42", "message": "Disk usage 98% on /data"}
+{"timestamp": "2026-01-10T02:26:00", "level": "ERROR", "service": "storage", "host": "storage-2", "trace_id": "f37695046be2", "message": "Object upload failed, retrying"}
+{"timestamp": "2026-01-10T02:29:00", "level": "ERROR", "service": "storage", "host": "storage-2", "trace_id": "9e51e92cfb0f", "message": "Write failed: no space left on device"}
+{"timestamp": "2026-01-10T02:31:00", "level": "ERROR", "service": "storage", "host": "storage-2", "trace_id": "cede7ef6da62", "message": "Object upload failed, retrying"}
+{"timestamp": "2026-01-10T02:32:00", "level": "ERROR", "service": "storage", "host": "storage-2", "trace_id": "797f9387e48a", "message": "Object upload failed, retrying"}
+{"timestamp": "2026-01-10T02:33:00", "level": "ERROR", "service": "storage", "host": "storage-2", "trace_id": "e29f5db588f4", "message": "Object upload failed, retrying"}
+{"timestamp": "2026-01-10T02:34:00", "level": "ERROR", "service": "storage", "host": "storage-2", "trace_id": "6d43a0dbc8e0", "message": "Write failed: no space left on device"}
+{"timestamp": "2026-01-10T02:35:00", "level": "WARN", "service": "export", "host": "export-1", "trace_id": "4aac54a182aa", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-10T02:35:00", "level": "ERROR", "service": "storage", "host": "storage-2", "trace_id": "f7e0ad30bb5e", "message": "Disk usage 98% on /data"}
+{"timestamp": "2026-01-10T02:37:00", "level": "ERROR", "service": "storage", "host": "storage-2", "trace_id": "36492e4f9589", "message": "Object upload failed, retrying"}
+{"timestamp": "2026-01-10T02:40:00", "level": "ERROR", "service": "storage", "host": "storage-2", "trace_id": "5f96d17b8a6f", "message": "Disk usage 98% on /data"}
+{"timestamp": "2026-01-10T02:41:00", "level": "ERROR", "service": "storage", "host": "storage-2", "trace_id": "590182538dc4", "message": "Write failed: no space left on device"}
+{"timestamp": "2026-01-10T02:42:00", "level": "ERROR", "service": "storage", "host": "storage-2", "trace_id": "e769a1ab8b19", "message": "Object upload failed, retrying"}
+{"timestamp": "2026-01-10T02:44:00", "level": "ERROR", "service": "storage", "host": "storage-2", "trace_id": "3da4b3304c7f", "message": "Disk usage 98% on /data"}
+{"timestamp": "2026-01-10T02:45:00", "level": "ERROR", "service": "storage", "host": "storage-2", "trace_id": "37da7c289562", "message": "Disk usage 98% on /data"}
+{"timestamp": "2026-01-10T02:46:00", "level": "ERROR", "service": "storage", "host": "storage-2", "trace_id": "621277736cf6", "message": "Object upload failed, retrying"}
+{"timestamp": "2026-01-10T02:47:00", "level": "ERROR", "service": "storage", "host": "storage-2", "trace_id": "3be42949b7d4", "message": "Object upload failed, retrying"}
+{"timestamp": "2026-01-10T02:48:00", "level": "ERROR", "service": "storage", "host": "storage-2", "trace_id": "8b1ae34bd70d", "message": "Disk usage 98% on /data"}
+{"timestamp": "2026-01-10T02:50:00", "level": "ERROR", "service": "storage", "host": "storage-2", "trace_id": "7894089cd1f7", "message": "Object upload failed, retrying"}
+{"timestamp": "2026-01-10T02:52:00", "level": "ERROR", "service": "storage", "host": "storage-2", "trace_id": "4107df1f2125", "message": "Disk usage 98% on /data"}
+{"timestamp": "2026-01-10T02:55:00", "level": "ERROR", "service": "storage", "host": "storage-2", "trace_id": "6859ba7227e4", "message": "Disk usage 98% on /data"}
+{"timestamp": "2026-01-10T02:57:00", "level": "ERROR", "service": "storage", "host": "storage-2", "trace_id": "e0a758daab58", "message": "Object upload failed, retrying"}
+{"timestamp": "2026-01-10T02:58:00", "level": "ERROR", "service": "storage", "host": "storage-2", "trace_id": "2c289e5b71e4", "message": "Object upload failed, retrying"}
+{"timestamp": "2026-01-10T03:00:00", "level": "WARN", "service": "export", "host": "export-1", "trace_id": "755150c35a98", "message": "Slow query detected: 848 ms"}
+{"timestamp": "2026-01-10T03:00:00", "level": "ERROR", "service": "storage", "host": "storage-2", "trace_id": "24e9f479683b", "message": "Object upload failed, retrying"}
+{"timestamp": "2026-01-10T03:01:00", "level": "ERROR", "service": "storage", "host": "storage-2", "trace_id": "120b8047d1a8", "message": "Write failed: no space left on device"}
+{"timestamp": "2026-01-10T03:04:00", "level": "ERROR", "service": "storage", "host": "storage-2", "trace_id": "b59e6ce870e0", "message": "Object upload failed, retrying"}
+{"timestamp": "2026-01-10T03:05:00", "level": "ERROR", "service": "storage", "host": "storage-2", "trace_id": "02c001a0f665", "message": "Object upload failed, retrying"}
+{"timestamp": "2026-01-10T03:08:00", "level": "ERROR", "service": "storage", "host": "storage-2", "trace_id": "a87bdd21c710", "message": "Object upload failed, retrying"}
+{"timestamp": "2026-01-10T03:09:00", "level": "ERROR", "service": "storage", "host": "storage-2", "trace_id": "e2640f162dea", "message": "Disk usage 98% on /data"}
+{"timestamp": "2026-01-10T03:12:00", "level": "ERROR", "service": "storage", "host": "storage-2", "trace_id": "333ef7e7f24e", "message": "Write failed: no space left on device"}
+{"timestamp": "2026-01-10T03:13:00", "level": "ERROR", "service": "storage", "host": "storage-2", "trace_id": "5f0a11afca72", "message": "Disk usage 98% on /data"}
+{"timestamp": "2026-01-10T03:17:00", "level": "ERROR", "service": "storage", "host": "storage-2", "trace_id": "6af9f37259ac", "message": "Disk usage 98% on /data"}
+{"timestamp": "2026-01-10T03:20:00", "level": "ERROR", "service": "storage", "host": "storage-2", "trace_id": "6c2ea809b44e", "message": "Disk usage 98% on /data"}
+{"timestamp": "2026-01-10T03:21:00", "level": "ERROR", "service": "storage", "host": "storage-2", "trace_id": "16d46342eb28", "message": "Write failed: no space left on device"}
+{"timestamp": "2026-01-10T03:23:00", "level": "ERROR", "service": "storage", "host": "storage-2", "trace_id": "30e03094cdd1", "message": "Object upload failed, retrying"}
+{"timestamp": "2026-01-10T03:25:00", "level": "ERROR", "service": "storage", "host": "storage-2", "trace_id": "87ab6e51b325", "message": "Write failed: no space left on device"}
+{"timestamp": "2026-01-10T03:26:00", "level": "ERROR", "service": "storage", "host": "storage-2", "trace_id": "36672c81a8fb", "message": "Disk usage 98% on /data"}
+{"timestamp": "2026-01-10T03:27:00", "level": "ERROR", "service": "storage", "host": "storage-2", "trace_id": "fd6e50c3cdcc", "message": "Write failed: no space left on device"}
+{"timestamp": "2026-01-10T03:28:00", "level": "ERROR", "service": "storage", "host": "storage-2", "trace_id": "a65b5d66517a", "message": "Write failed: no space left on device"}
+{"timestamp": "2026-01-10T03:29:00", "level": "ERROR", "service": "storage", "host": "storage-2", "trace_id": "b68b51a61898", "message": "Disk usage 98% on /data"}
+{"timestamp": "2026-01-10T03:30:00", "level": "ERROR", "service": "storage", "host": "storage-2", "trace_id": "165e76d59fcb", "message": "Disk usage 98% on /data"}
+{"timestamp": "2026-01-10T03:31:00", "level": "ERROR", "service": "storage", "host": "storage-2", "trace_id": "2180c6dafddb", "message": "Write failed: no space left on device"}
+{"timestamp": "2026-01-10T03:32:00", "level": "ERROR", "service": "storage", "host": "storage-2", "trace_id": "66c9a10b9ef6", "message": "Disk usage 98% on /data"}
+{"timestamp": "2026-01-10T03:33:00", "level": "ERROR", "service": "storage", "host": "storage-2", "trace_id": "8064b40ca07d", "message": "Object upload failed, retrying"}
+{"timestamp": "2026-01-10T03:35:00", "level": "ERROR", "service": "storage", "host": "storage-2", "trace_id": "14fe0fe1d960", "message": "Disk usage 98% on /data"}
+{"timestamp": "2026-01-10T03:38:00", "level": "ERROR", "service": "storage", "host": "storage-2", "trace_id": "d290265b5d17", "message": "Write failed: no space left on device"}
+{"timestamp": "2026-01-10T03:39:00", "level": "ERROR", "service": "storage", "host": "storage-2", "trace_id": "83c6b1e94158", "message": "Write failed: no space left on device"}
+{"timestamp": "2026-01-10T03:40:00", "level": "ERROR", "service": "storage", "host": "storage-2", "trace_id": "7ef9d74a3bf1", "message": "Object upload failed, retrying"}
+{"timestamp": "2026-01-10T03:42:00", "level": "ERROR", "service": "storage", "host": "storage-2", "trace_id": "a23c6a54f084", "message": "Object upload failed, retrying"}
+{"timestamp": "2026-01-10T03:43:00", "level": "ERROR", "service": "storage", "host": "storage-2", "trace_id": "cdea96933a80", "message": "Object upload failed, retrying"}
+{"timestamp": "2026-01-10T03:44:00", "level": "ERROR", "service": "storage", "host": "storage-2", "trace_id": "9e7cd7b01d93", "message": "Disk usage 98% on /data"}
+{"timestamp": "2026-01-10T03:45:00", "level": "ERROR", "service": "storage", "host": "storage-2", "trace_id": "a9152513bcb1", "message": "Write failed: no space left on device"}
+{"timestamp": "2026-01-10T03:46:00", "level": "ERROR", "service": "storage", "host": "storage-2", "trace_id": "aaafe77d53c9", "message": "Disk usage 98% on /data"}
+{"timestamp": "2026-01-10T03:48:00", "level": "ERROR", "service": "storage", "host": "storage-2", "trace_id": "939311eb10aa", "message": "Object upload failed, retrying"}
+{"timestamp": "2026-01-10T03:50:00", "level": "ERROR", "service": "storage", "host": "storage-2", "trace_id": "d199c2eaf9d7", "message": "Object upload failed, retrying"}
+{"timestamp": "2026-01-10T03:52:00", "level": "ERROR", "service": "storage", "host": "storage-2", "trace_id": "3c607163d7b7", "message": "Write failed: no space left on device"}
+{"timestamp": "2026-01-10T03:53:00", "level": "ERROR", "service": "storage", "host": "storage-2", "trace_id": "4010c3473de8", "message": "Disk usage 98% on /data"}
+{"timestamp": "2026-01-10T03:55:00", "level": "ERROR", "service": "storage", "host": "storage-2", "trace_id": "84f10259210d", "message": "Write failed: no space left on device"}
+{"timestamp": "2026-01-10T03:57:00", "level": "ERROR", "service": "storage", "host": "storage-2", "trace_id": "da676f0abb19", "message": "Object upload failed, retrying"}
+{"timestamp": "2026-01-10T03:58:00", "level": "ERROR", "service": "storage", "host": "storage-2", "trace_id": "2609c0bb87ca", "message": "Write failed: no space left on device"}
+{"timestamp": "2026-01-10T03:59:00", "level": "ERROR", "service": "storage", "host": "storage-2", "trace_id": "7dcc576b70b6", "message": "Object upload failed, retrying"}
+{"timestamp": "2026-01-10T06:26:00", "level": "WARN", "service": "export", "host": "export-1", "trace_id": "a5955181fccd", "message": "Slow query detected: 791 ms"}
+{"timestamp": "2026-01-10T06:49:00", "level": "WARN", "service": "export", "host": "export-1", "trace_id": "e1f85cab3c71", "message": "Slow query detected: 403 ms"}
+{"timestamp": "2026-01-10T08:09:00", "level": "WARN", "service": "viewer", "host": "viewer-1", "trace_id": "4676a89354c1", "message": "Slow query detected: 544 ms"}
+{"timestamp": "2026-01-10T08:25:00", "level": "WARN", "service": "storage", "host": "storage-1", "trace_id": "c86552f4d974", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-10T08:29:00", "level": "WARN", "service": "storage", "host": "storage-2", "trace_id": "e4b293338878", "message": "Slow query detected: 217 ms"}
+{"timestamp": "2026-01-10T08:29:00", "level": "WARN", "service": "storage", "host": "storage-2", "trace_id": "9c455e8b9a0b", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-10T11:15:00", "level": "WARN", "service": "export", "host": "export-1", "trace_id": "4547b69311af", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-10T11:25:00", "level": "WARN", "service": "storage", "host": "storage-1", "trace_id": "688e2f47bb49", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-10T13:41:00", "level": "WARN", "service": "auth", "host": "auth-2", "trace_id": "7860229c5332", "message": "Slow query detected: 157 ms"}
+{"timestamp": "2026-01-10T14:46:00", "level": "WARN", "service": "viewer", "host": "viewer-1", "trace_id": "6a07c9bc4de4", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-10T15:01:00", "level": "WARN", "service": "export", "host": "export-2", "trace_id": "92b3685b0478", "message": "Slow query detected: 133 ms"}
+{"timestamp": "2026-01-10T15:14:00", "level": "WARN", "service": "storage", "host": "storage-1", "trace_id": "932865aa52e7", "message": "Slow query detected: 306 ms"}
+{"timestamp": "2026-01-10T15:57:00", "level": "WARN", "service": "export", "host": "export-2", "trace_id": "f26c11c8071f", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-10T16:02:00", "level": "WARN", "service": "storage", "host": "storage-2", "trace_id": "8e0cdfd1e2b5", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-10T20:01:00", "level": "WARN", "service": "viewer", "host": "viewer-1", "trace_id": "f4f47d8bf40c", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-10T20:43:00", "level": "WARN", "service": "export", "host": "export-2", "trace_id": "4acb86de311b", "message": "Slow query detected: 66 ms"}
+{"timestamp": "2026-01-10T21:09:00", "level": "WARN", "service": "viewer", "host": "viewer-2", "trace_id": "7d827ad6da51", "message": "Slow query detected: 604 ms"}
+{"timestamp": "2026-01-10T22:34:00", "level": "WARN", "service": "storage", "host": "storage-1", "trace_id": "f77c138d6e85", "message": "Slow query detected: 210 ms"}
+{"timestamp": "2026-01-10T23:01:00", "level": "WARN", "service": "auth", "host": "auth-1", "trace_id": "b23f5676a55c", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-11T03:14:00", "level": "WARN", "service": "storage", "host": "storage-2", "trace_id": "ac9bd7d35d83", "message": "Slow query detected: 585 ms"}
+{"timestamp": "2026-01-11T03:27:00", "level": "WARN", "service": "export", "host": "export-2", "trace_id": "23aa250ab34d", "message": "Slow query detected: 203 ms"}
+{"timestamp": "2026-01-11T04:05:00", "level": "WARN", "service": "auth", "host": "auth-2", "trace_id": "e196cd4d4253", "message": "Slow query detected: 531 ms"}
+{"timestamp": "2026-01-11T04:32:00", "level": "WARN", "service": "auth", "host": "auth-2", "trace_id": "6e1993430a8a", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-11T04:33:00", "level": "WARN", "service": "auth", "host": "auth-1", "trace_id": "b0fbafe96f5d", "message": "Slow query detected: 188 ms"}
+{"timestamp": "2026-01-11T06:08:00", "level": "WARN", "service": "auth", "host": "auth-1", "trace_id": "1b3a677dfa22", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-11T06:14:00", "level": "WARN", "service": "auth", "host": "auth-1", "trace_id": "17bb0fa71078", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-11T06:17:00", "level": "WARN", "service": "storage", "host": "storage-1", "trace_id": "dc9b11d759a6", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-11T06:26:00", "level": "WARN", "service": "export", "host": "export-2", "trace_id": "77da03bba675", "message": "Slow query detected: 401 ms"}
+{"timestamp": "2026-01-11T06:59:00", "level": "WARN", "service": "export", "host": "export-1", "trace_id": "bff749f92d00", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-11T07:45:00", "level": "WARN", "service": "export", "host": "export-2", "trace_id": "d5eb2f47a13c", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-11T08:01:00", "level": "WARN", "service": "auth", "host": "auth-2", "trace_id": "fad67687541d", "message": "Slow query detected: 849 ms"}
+{"timestamp": "2026-01-11T08:13:00", "level": "WARN", "service": "export", "host": "export-2", "trace_id": "6ccd59c04653", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-11T09:03:00", "level": "WARN", "service": "viewer", "host": "viewer-2", "trace_id": "19aab107fca3", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-11T10:49:00", "level": "WARN", "service": "export", "host": "export-2", "trace_id": "5ecd71799862", "message": "Slow query detected: 537 ms"}
+{"timestamp": "2026-01-11T11:06:00", "level": "WARN", "service": "viewer", "host": "viewer-2", "trace_id": "28eeaaec423e", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-11T11:12:00", "level": "WARN", "service": "export", "host": "export-2", "trace_id": "f62047b5730f", "message": "Slow query detected: 579 ms"}
+{"timestamp": "2026-01-11T11:20:00", "level": "WARN", "service": "export", "host": "export-1", "trace_id": "d5b4118e9c29", "message": "Slow query detected: 586 ms"}
+{"timestamp": "2026-01-11T12:22:00", "level": "WARN", "service": "export", "host": "export-2", "trace_id": "44747494f6cb", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-11T12:24:00", "level": "WARN", "service": "storage", "host": "storage-1", "trace_id": "f6c3083264c0", "message": "Slow query detected: 321 ms"}
+{"timestamp": "2026-01-11T12:44:00", "level": "WARN", "service": "storage", "host": "storage-2", "trace_id": "8c0a06d45b32", "message": "Slow query detected: 490 ms"}
+{"timestamp": "2026-01-11T12:53:00", "level": "WARN", "service": "viewer", "host": "viewer-2", "trace_id": "059e6bbfef90", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-11T13:33:00", "level": "WARN", "service": "storage", "host": "storage-1", "trace_id": "2d9fed7b8ed4", "message": "Slow query detected: 844 ms"}
+{"timestamp": "2026-01-11T13:50:00", "level": "WARN", "service": "auth", "host": "auth-2", "trace_id": "5a86e18eb572", "message": "Slow query detected: 414 ms"}
+{"timestamp": "2026-01-11T14:31:00", "level": "WARN", "service": "auth", "host": "auth-1", "trace_id": "3a9ab331ff00", "message": "Slow query detected: 839 ms"}
+{"timestamp": "2026-01-11T14:38:00", "level": "WARN", "service": "export", "host": "export-2", "trace_id": "a81d7f62d250", "message": "Slow query detected: 407 ms"}
+{"timestamp": "2026-01-11T15:03:00", "level": "WARN", "service": "auth", "host": "auth-2", "trace_id": "60f8f5ab1ab6", "message": "Slow query detected: 829 ms"}
+{"timestamp": "2026-01-11T15:10:00", "level": "WARN", "service": "auth", "host": "auth-1", "trace_id": "cb310b244272", "message": "Slow query detected: 747 ms"}
+{"timestamp": "2026-01-11T15:23:00", "level": "WARN", "service": "export", "host": "export-1", "trace_id": "4fac8cee57bd", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-11T15:24:00", "level": "WARN", "service": "export", "host": "export-1", "trace_id": "6340a3d9ba90", "message": "Slow query detected: 632 ms"}
+{"timestamp": "2026-01-11T16:29:00", "level": "WARN", "service": "auth", "host": "auth-1", "trace_id": "7312572c4f0b", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-11T17:19:00", "level": "WARN", "service": "storage", "host": "storage-2", "trace_id": "868126694895", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-11T17:26:00", "level": "WARN", "service": "auth", "host": "auth-2", "trace_id": "a30e404083de", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-11T17:53:00", "level": "WARN", "service": "viewer", "host": "viewer-1", "trace_id": "5b2d48bf08f0", "message": "Slow query detected: 139 ms"}
+{"timestamp": "2026-01-11T20:16:00", "level": "WARN", "service": "viewer", "host": "viewer-2", "trace_id": "3e34cf369261", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-11T20:22:00", "level": "WARN", "service": "viewer", "host": "viewer-2", "trace_id": "5e76ff4b1e9e", "message": "Slow query detected: 614 ms"}
+{"timestamp": "2026-01-11T20:33:00", "level": "WARN", "service": "export", "host": "export-1", "trace_id": "ec4b026ff840", "message": "Slow query detected: 462 ms"}
+{"timestamp": "2026-01-11T20:33:00", "level": "WARN", "service": "auth", "host": "auth-1", "trace_id": "cd8ebb398bb4", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-11T22:12:00", "level": "WARN", "service": "storage", "host": "storage-2", "trace_id": "6d831f49443a", "message": "Slow query detected: 492 ms"}
+{"timestamp": "2026-01-11T23:13:00", "level": "WARN", "service": "viewer", "host": "viewer-1", "trace_id": "6245ac2855de", "message": "Slow query detected: 297 ms"}
+{"timestamp": "2026-01-12T02:06:00", "level": "WARN", "service": "export", "host": "export-1", "trace_id": "72bf6232bdf6", "message": "Slow query detected: 811 ms"}
+{"timestamp": "2026-01-12T02:31:00", "level": "WARN", "service": "storage", "host": "storage-2", "trace_id": "97efa2aae016", "message": "Slow query detected: 542 ms"}
+{"timestamp": "2026-01-12T03:08:00", "level": "WARN", "service": "auth", "host": "auth-1", "trace_id": "b78caba4e605", "message": "Slow query detected: 249 ms"}
+{"timestamp": "2026-01-12T06:01:00", "level": "WARN", "service": "storage", "host": "storage-2", "trace_id": "c82f7bba5728", "message": "Slow query detected: 455 ms"}
+{"timestamp": "2026-01-12T06:47:00", "level": "WARN", "service": "viewer", "host": "viewer-2", "trace_id": "73afe018e1fe", "message": "Slow query detected: 636 ms"}
+{"timestamp": "2026-01-12T06:54:00", "level": "WARN", "service": "auth", "host": "auth-1", "trace_id": "aafa108edc31", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-12T07:17:00", "level": "WARN", "service": "storage", "host": "storage-2", "trace_id": "1a7dea7f3fe2", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-12T08:58:00", "level": "WARN", "service": "viewer", "host": "viewer-1", "trace_id": "b16d7537f490", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-12T09:26:00", "level": "WARN", "service": "auth", "host": "auth-2", "trace_id": "a53cee2ab802", "message": "Slow query detected: 387 ms"}
+{"timestamp": "2026-01-12T11:05:00", "level": "ERROR", "service": "auth", "host": "auth-2", "trace_id": "e0b1ef0be51a", "message": "Token cache miss ratio 97%"}
+{"timestamp": "2026-01-12T11:07:00", "level": "ERROR", "service": "auth", "host": "auth-1", "trace_id": "9a05afb39ff8", "message": "Token cache miss ratio 97%"}
+{"timestamp": "2026-01-12T11:08:00", "level": "WARN", "service": "storage", "host": "storage-1", "trace_id": "82d52e175650", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-12T11:08:00", "level": "ERROR", "service": "auth", "host": "auth-2", "trace_id": "ef8b455d954d", "message": "Token cache miss ratio 97%"}
+{"timestamp": "2026-01-12T11:09:00", "level": "ERROR", "service": "auth", "host": "auth-1", "trace_id": "cc824e9c3ce1", "message": "Login latency above SLO"}
+{"timestamp": "2026-01-12T11:10:00", "level": "ERROR", "service": "auth", "host": "auth-1", "trace_id": "03fba5e7c58f", "message": "Token cache miss ratio 97%"}
+{"timestamp": "2026-01-12T11:12:00", "level": "ERROR", "service": "auth", "host": "auth-1", "trace_id": "a1fa2c2baa93", "message": "DB connection pool exhausted"}
+{"timestamp": "2026-01-12T11:14:00", "level": "ERROR", "service": "auth", "host": "auth-2", "trace_id": "fabaea56991c", "message": "Login latency above SLO"}
+{"timestamp": "2026-01-12T11:15:00", "level": "ERROR", "service": "auth", "host": "auth-1", "trace_id": "626ea4286eb7", "message": "DB connection pool exhausted"}
+{"timestamp": "2026-01-12T11:16:00", "level": "ERROR", "service": "auth", "host": "auth-2", "trace_id": "255c6b93604f", "message": "Login latency above SLO"}
+{"timestamp": "2026-01-12T11:17:00", "level": "ERROR", "service": "auth", "host": "auth-1", "trace_id": "858817061b5e", "message": "DB connection pool exhausted"}
+{"timestamp": "2026-01-12T11:18:00", "level": "ERROR", "service": "auth", "host": "auth-2", "trace_id": "578ce34661d4", "message": "Login latency above SLO"}
+{"timestamp": "2026-01-12T11:20:00", "level": "WARN", "service": "export", "host": "export-2", "trace_id": "d3c99c91a550", "message": "Slow query detected: 647 ms"}
+{"timestamp": "2026-01-12T11:22:00", "level": "ERROR", "service": "auth", "host": "auth-1", "trace_id": "ce0a458f9a14", "message": "DB connection pool exhausted"}
+{"timestamp": "2026-01-12T11:25:00", "level": "ERROR", "service": "auth", "host": "auth-1", "trace_id": "848e233ec683", "message": "Token cache miss ratio 97%"}
+{"timestamp": "2026-01-12T11:27:00", "level": "ERROR", "service": "auth", "host": "auth-1", "trace_id": "d62ce2743594", "message": "Login latency above SLO"}
+{"timestamp": "2026-01-12T11:28:00", "level": "ERROR", "service": "auth", "host": "auth-2", "trace_id": "5e6e22155d53", "message": "Token cache miss ratio 97%"}
+{"timestamp": "2026-01-12T11:53:00", "level": "WARN", "service": "viewer", "host": "viewer-1", "trace_id": "ebc1fe883700", "message": "Slow query detected: 688 ms"}
+{"timestamp": "2026-01-12T12:09:00", "level": "WARN", "service": "viewer", "host": "viewer-1", "trace_id": "a8fa0e1c09be", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-12T13:06:00", "level": "WARN", "service": "viewer", "host": "viewer-2", "trace_id": "f8566c222159", "message": "Slow query detected: 390 ms"}
+{"timestamp": "2026-01-12T13:14:00", "level": "WARN", "service": "auth", "host": "auth-1", "trace_id": "6f2e26602884", "message": "Slow query detected: 93 ms"}
+{"timestamp": "2026-01-12T14:49:00", "level": "WARN", "service": "auth", "host": "auth-1", "trace_id": "452085e57b0a", "message": "Slow query detected: 158 ms"}
+{"timestamp": "2026-01-12T15:12:00", "level": "WARN", "service": "auth", "host": "auth-2", "trace_id": "dcbb3dca3c8b", "message": "Slow query detected: 627 ms"}
+{"timestamp": "2026-01-12T16:00:00", "level": "WARN", "service": "auth", "host": "auth-1", "trace_id": "a3b6a3ec883f", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-12T16:27:00", "level": "WARN", "service": "viewer", "host": "viewer-1", "trace_id": "fbbdcf1f03f1", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-12T16:29:00", "level": "WARN", "service": "viewer", "host": "viewer-2", "trace_id": "26a85b813d76", "message": "Slow query detected: 56 ms"}
+{"timestamp": "2026-01-12T16:30:00", "level": "WARN", "service": "export", "host": "export-1", "trace_id": "b78a43584d20", "message": "Slow query detected: 779 ms"}
+{"timestamp": "2026-01-12T17:46:00", "level": "WARN", "service": "export", "host": "export-1", "trace_id": "df88e56b97e5", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-12T18:08:00", "level": "WARN", "service": "export", "host": "export-1", "trace_id": "38a968e89498", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-12T19:09:00", "level": "WARN", "service": "viewer", "host": "viewer-1", "trace_id": "5de7e79ef65f", "message": "Slow query detected: 287 ms"}
+{"timestamp": "2026-01-12T19:14:00", "level": "WARN", "service": "export", "host": "export-1", "trace_id": "5418fb340194", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-12T19:15:00", "level": "WARN", "service": "export", "host": "export-2", "trace_id": "b9b0c0d5a69b", "message": "Slow query detected: 702 ms"}
+{"timestamp": "2026-01-12T19:30:00", "level": "WARN", "service": "auth", "host": "auth-1", "trace_id": "c72a1f710c80", "message": "Slow query detected: 516 ms"}
+{"timestamp": "2026-01-12T19:43:00", "level": "WARN", "service": "storage", "host": "storage-2", "trace_id": "a1c719c4f826", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-12T19:44:00", "level": "WARN", "service": "export", "host": "export-1", "trace_id": "2bf0821d1a37", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-12T19:52:00", "level": "WARN", "service": "export", "host": "export-1", "trace_id": "b6c9154b7bf9", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-12T20:00:00", "level": "WARN", "service": "auth", "host": "auth-1", "trace_id": "fb17e0f64565", "message": "Slow query detected: 688 ms"}
+{"timestamp": "2026-01-12T20:17:00", "level": "WARN", "service": "auth", "host": "auth-1", "trace_id": "6d0a2af0fb0d", "message": "Slow query detected: 602 ms"}
+{"timestamp": "2026-01-12T21:58:00", "level": "WARN", "service": "viewer", "host": "viewer-1", "trace_id": "3cd7710fa76e", "message": "Slow query detected: 738 ms"}
+{"timestamp": "2026-01-12T22:17:00", "level": "WARN", "service": "auth", "host": "auth-1", "trace_id": "8cb35011a50b", "message": "Slow query detected: 140 ms"}
+{"timestamp": "2026-01-12T22:33:00", "level": "WARN", "service": "storage", "host": "storage-2", "trace_id": "03e72f08d806", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-12T23:02:00", "level": "WARN", "service": "auth", "host": "auth-1", "trace_id": "a6a0d24b7c7b", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-12T23:07:00", "level": "WARN", "service": "viewer", "host": "viewer-2", "trace_id": "1635893d1003", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-12T23:27:00", "level": "WARN", "service": "export", "host": "export-1", "trace_id": "4776f430e8da", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-12T23:32:00", "level": "WARN", "service": "viewer", "host": "viewer-2", "trace_id": "c1a72d8258d1", "message": "Slow query detected: 133 ms"}
+{"timestamp": "2026-01-12T23:56:00", "level": "WARN", "service": "storage", "host": "storage-2", "trace_id": "883944258a5f", "message": "Slow query detected: 303 ms"}
+{"timestamp": "2026-01-13T00:48:00", "level": "WARN", "service": "export", "host": "export-2", "trace_id": "30ed9f232329", "message": "Slow query detected: 83 ms"}
+{"timestamp": "2026-01-13T01:10:00", "level": "WARN", "service": "storage", "host": "storage-1", "trace_id": "9a373f0a0e39", "message": "Slow query detected: 890 ms"}
+{"timestamp": "2026-01-13T01:38:00", "level": "WARN", "service": "viewer", "host": "viewer-1", "trace_id": "2ef592c3c02a", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-13T02:49:00", "level": "WARN", "service": "storage", "host": "storage-2", "trace_id": "1cc12c2cdafe", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-13T02:56:00", "level": "WARN", "service": "auth", "host": "auth-1", "trace_id": "3d6429ee5528", "message": "Slow query detected: 870 ms"}
+{"timestamp": "2026-01-13T04:04:00", "level": "WARN", "service": "export", "host": "export-1", "trace_id": "5ee55ecaebfc", "message": "Slow query detected: 289 ms"}
+{"timestamp": "2026-01-13T04:11:00", "level": "WARN", "service": "viewer", "host": "viewer-2", "trace_id": "905071af2657", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-13T04:57:00", "level": "WARN", "service": "storage", "host": "storage-1", "trace_id": "4f378b8b05f7", "message": "Slow query detected: 449 ms"}
+{"timestamp": "2026-01-13T05:37:00", "level": "WARN", "service": "auth", "host": "auth-1", "trace_id": "888450f28eab", "message": "Slow query detected: 296 ms"}
+{"timestamp": "2026-01-13T06:00:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "e71a305fae02", "message": "Heap usage growing steadily: 82%"}
+{"timestamp": "2026-01-13T06:01:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "c12e35db425d", "message": "Image buffer count above expected"}
+{"timestamp": "2026-01-13T06:03:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "c43a7aeedb23", "message": "GC pause 1800 ms"}
+{"timestamp": "2026-01-13T06:04:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "872c933fc9cc", "message": "GC pause 1800 ms"}
+{"timestamp": "2026-01-13T06:05:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "cd1044936058", "message": "Heap usage growing steadily: 82%"}
+{"timestamp": "2026-01-13T06:06:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "b73b14016a04", "message": "Image buffer count above expected"}
+{"timestamp": "2026-01-13T06:10:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "68ff2830803e", "message": "GC pause 1800 ms"}
+{"timestamp": "2026-01-13T06:12:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "3d09e8546c0d", "message": "GC pause 1800 ms"}
+{"timestamp": "2026-01-13T06:13:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "ef67f7c3c444", "message": "Heap usage growing steadily: 82%"}
+{"timestamp": "2026-01-13T06:14:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "f25e413d002a", "message": "Heap usage growing steadily: 82%"}
+{"timestamp": "2026-01-13T06:16:00", "level": "WARN", "service": "auth", "host": "auth-2", "trace_id": "a80e6d699fcd", "message": "Slow query detected: 332 ms"}
+{"timestamp": "2026-01-13T06:16:00", "level": "WARN", "service": "storage", "host": "storage-1", "trace_id": "1130be43e744", "message": "Slow query detected: 605 ms"}
+{"timestamp": "2026-01-13T06:17:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "9dbacbd98030", "message": "Heap usage growing steadily: 82%"}
+{"timestamp": "2026-01-13T06:18:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "af1f12f708b9", "message": "GC pause 1800 ms"}
+{"timestamp": "2026-01-13T06:19:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "dd176c862d0d", "message": "GC pause 1800 ms"}
+{"timestamp": "2026-01-13T06:21:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "e90c767ca42c", "message": "Heap usage growing steadily: 82%"}
+{"timestamp": "2026-01-13T06:29:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "eacc23c46430", "message": "GC pause 1800 ms"}
+{"timestamp": "2026-01-13T06:31:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "c37c9f7a4de5", "message": "GC pause 1800 ms"}
+{"timestamp": "2026-01-13T06:32:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "0efecfdeaadf", "message": "Heap usage growing steadily: 82%"}
+{"timestamp": "2026-01-13T06:34:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "98e6d1f4d094", "message": "Image buffer count above expected"}
+{"timestamp": "2026-01-13T06:35:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "f3a1699dd7b0", "message": "Heap usage growing steadily: 82%"}
+{"timestamp": "2026-01-13T06:36:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "d1dc279dd167", "message": "Heap usage growing steadily: 82%"}
+{"timestamp": "2026-01-13T06:41:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "cec6b7becab3", "message": "Image buffer count above expected"}
+{"timestamp": "2026-01-13T06:43:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "9ba6709856e6", "message": "Image buffer count above expected"}
+{"timestamp": "2026-01-13T06:44:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "c74cf73714b7", "message": "Heap usage growing steadily: 82%"}
+{"timestamp": "2026-01-13T06:45:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "374c2c027bca", "message": "Image buffer count above expected"}
+{"timestamp": "2026-01-13T06:47:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "140a0a2501c4", "message": "Image buffer count above expected"}
+{"timestamp": "2026-01-13T06:48:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "e1915d6683c5", "message": "GC pause 1800 ms"}
+{"timestamp": "2026-01-13T06:49:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "2447c8855d79", "message": "Image buffer count above expected"}
+{"timestamp": "2026-01-13T06:50:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "f49986d768ee", "message": "GC pause 1800 ms"}
+{"timestamp": "2026-01-13T06:51:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "250ecde7be0d", "message": "Heap usage growing steadily: 82%"}
+{"timestamp": "2026-01-13T06:52:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "b5ee33e2d054", "message": "GC pause 1800 ms"}
+{"timestamp": "2026-01-13T06:53:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "944f27a54886", "message": "GC pause 1800 ms"}
+{"timestamp": "2026-01-13T06:54:00", "level": "WARN", "service": "storage", "host": "storage-1", "trace_id": "8bf2149a226b", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-13T06:56:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "6c04d8cd7a26", "message": "GC pause 1800 ms"}
+{"timestamp": "2026-01-13T06:57:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "9e7e2f868ea9", "message": "Heap usage growing steadily: 82%"}
+{"timestamp": "2026-01-13T06:59:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "fa2657c00ce6", "message": "Heap usage growing steadily: 82%"}
+{"timestamp": "2026-01-13T07:02:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "a58be4477579", "message": "Heap usage growing steadily: 82%"}
+{"timestamp": "2026-01-13T07:03:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "10629374339c", "message": "Image buffer count above expected"}
+{"timestamp": "2026-01-13T07:05:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "50ba75bee453", "message": "Image buffer count above expected"}
+{"timestamp": "2026-01-13T07:07:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "34e1a2d20c3e", "message": "Heap usage growing steadily: 82%"}
+{"timestamp": "2026-01-13T07:10:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "b2f7d1da760f", "message": "Heap usage growing steadily: 82%"}
+{"timestamp": "2026-01-13T07:11:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "3f82a15a4bf4", "message": "Heap usage growing steadily: 82%"}
+{"timestamp": "2026-01-13T07:12:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "fbca18fecef4", "message": "Heap usage growing steadily: 82%"}
+{"timestamp": "2026-01-13T07:14:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "d494c7105714", "message": "Heap usage growing steadily: 82%"}
+{"timestamp": "2026-01-13T07:16:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "45b782c25ced", "message": "Heap usage growing steadily: 82%"}
+{"timestamp": "2026-01-13T07:17:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "c4a2f882efd6", "message": "GC pause 1800 ms"}
+{"timestamp": "2026-01-13T07:18:00", "level": "WARN", "service": "auth", "host": "auth-2", "trace_id": "507294bed994", "message": "Slow query detected: 319 ms"}
+{"timestamp": "2026-01-13T07:19:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "a7b5cae536d1", "message": "GC pause 1800 ms"}
+{"timestamp": "2026-01-13T07:21:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "369f7828f702", "message": "GC pause 1800 ms"}
+{"timestamp": "2026-01-13T07:22:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "86fb6dabb161", "message": "Image buffer count above expected"}
+{"timestamp": "2026-01-13T07:23:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "edf3587b147d", "message": "Heap usage growing steadily: 82%"}
+{"timestamp": "2026-01-13T07:25:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "c29cf9f4acf5", "message": "Heap usage growing steadily: 82%"}
+{"timestamp": "2026-01-13T07:26:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "8e8582a319e6", "message": "GC pause 1800 ms"}
+{"timestamp": "2026-01-13T07:28:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "830c88e59b35", "message": "Heap usage growing steadily: 82%"}
+{"timestamp": "2026-01-13T07:29:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "f8a90d221fe1", "message": "GC pause 1800 ms"}
+{"timestamp": "2026-01-13T07:32:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "7f068330d77a", "message": "GC pause 1800 ms"}
+{"timestamp": "2026-01-13T07:34:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "72877970e8fa", "message": "Image buffer count above expected"}
+{"timestamp": "2026-01-13T07:35:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "5da63ef027c5", "message": "GC pause 1800 ms"}
+{"timestamp": "2026-01-13T07:36:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "60e34edd0b41", "message": "GC pause 1800 ms"}
+{"timestamp": "2026-01-13T07:41:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "236c12707241", "message": "Image buffer count above expected"}
+{"timestamp": "2026-01-13T07:43:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "402889d96e56", "message": "GC pause 1800 ms"}
+{"timestamp": "2026-01-13T07:45:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "751260cae40f", "message": "Image buffer count above expected"}
+{"timestamp": "2026-01-13T07:50:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "957ba2ea8909", "message": "GC pause 1800 ms"}
+{"timestamp": "2026-01-13T07:51:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "718a28589f00", "message": "Heap usage growing steadily: 82%"}
+{"timestamp": "2026-01-13T07:52:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "08595b8c581a", "message": "Heap usage growing steadily: 82%"}
+{"timestamp": "2026-01-13T07:53:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "5e5b853a002c", "message": "GC pause 1800 ms"}
+{"timestamp": "2026-01-13T07:58:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "97b75e700968", "message": "Image buffer count above expected"}
+{"timestamp": "2026-01-13T07:59:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "49d976a0ccdb", "message": "Image buffer count above expected"}
+{"timestamp": "2026-01-13T08:00:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "1631fa5250d8", "message": "GC pause 1800 ms"}
+{"timestamp": "2026-01-13T08:01:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "c7338a500608", "message": "Image buffer count above expected"}
+{"timestamp": "2026-01-13T08:02:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "4d30d45db63a", "message": "Image buffer count above expected"}
+{"timestamp": "2026-01-13T08:03:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "f72040c9b2a9", "message": "Heap usage growing steadily: 82%"}
+{"timestamp": "2026-01-13T08:04:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "e0225d989f3c", "message": "Image buffer count above expected"}
+{"timestamp": "2026-01-13T08:05:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "887a4c071bdf", "message": "Image buffer count above expected"}
+{"timestamp": "2026-01-13T08:06:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "d9273a377d88", "message": "GC pause 1800 ms"}
+{"timestamp": "2026-01-13T08:07:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "2889b37db4e7", "message": "Heap usage growing steadily: 82%"}
+{"timestamp": "2026-01-13T08:08:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "0308757d0c6e", "message": "Heap usage growing steadily: 82%"}
+{"timestamp": "2026-01-13T08:11:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "9253cb13ba07", "message": "GC pause 1800 ms"}
+{"timestamp": "2026-01-13T08:12:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "f319cc05b5a5", "message": "GC pause 1800 ms"}
+{"timestamp": "2026-01-13T08:13:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "cfef20b66ce2", "message": "Heap usage growing steadily: 82%"}
+{"timestamp": "2026-01-13T08:16:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "010ea5c99ef8", "message": "Image buffer count above expected"}
+{"timestamp": "2026-01-13T08:18:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "08cdd0413df0", "message": "Heap usage growing steadily: 82%"}
+{"timestamp": "2026-01-13T08:19:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "cf6e78d55fe7", "message": "Heap usage growing steadily: 82%"}
+{"timestamp": "2026-01-13T08:20:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "83fb6100c2d7", "message": "Image buffer count above expected"}
+{"timestamp": "2026-01-13T08:21:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "4c09e8270b63", "message": "GC pause 1800 ms"}
+{"timestamp": "2026-01-13T08:22:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "74ad05ce1eda", "message": "Image buffer count above expected"}
+{"timestamp": "2026-01-13T08:27:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "0a87d404fe6a", "message": "GC pause 1800 ms"}
+{"timestamp": "2026-01-13T08:28:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "a6c883999696", "message": "Image buffer count above expected"}
+{"timestamp": "2026-01-13T08:30:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "8e38bdf1392e", "message": "Heap usage growing steadily: 82%"}
+{"timestamp": "2026-01-13T08:32:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "ccde28152780", "message": "Image buffer count above expected"}
+{"timestamp": "2026-01-13T08:33:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "24e9ba82c19a", "message": "GC pause 1800 ms"}
+{"timestamp": "2026-01-13T08:35:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "e7cb57ddddb7", "message": "GC pause 1800 ms"}
+{"timestamp": "2026-01-13T08:36:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "91575a8c43ec", "message": "GC pause 1800 ms"}
+{"timestamp": "2026-01-13T08:37:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "6605340d5cdc", "message": "GC pause 1800 ms"}
+{"timestamp": "2026-01-13T08:38:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "c296c515d436", "message": "Image buffer count above expected"}
+{"timestamp": "2026-01-13T08:40:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "ca8af0004aaa", "message": "Heap usage growing steadily: 82%"}
+{"timestamp": "2026-01-13T08:41:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "573898270546", "message": "Heap usage growing steadily: 82%"}
+{"timestamp": "2026-01-13T08:44:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "9bf304dbf61a", "message": "Heap usage growing steadily: 82%"}
+{"timestamp": "2026-01-13T08:46:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "6781c68b82a6", "message": "GC pause 1800 ms"}
+{"timestamp": "2026-01-13T08:47:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "78071d653981", "message": "GC pause 1800 ms"}
+{"timestamp": "2026-01-13T08:48:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "69068120bf02", "message": "GC pause 1800 ms"}
+{"timestamp": "2026-01-13T08:50:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "0b497e5f9917", "message": "Image buffer count above expected"}
+{"timestamp": "2026-01-13T08:52:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "67c5593c0ce3", "message": "Image buffer count above expected"}
+{"timestamp": "2026-01-13T08:53:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "ebdcaee60d87", "message": "Heap usage growing steadily: 82%"}
+{"timestamp": "2026-01-13T08:58:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "c26303f018fa", "message": "Heap usage growing steadily: 82%"}
+{"timestamp": "2026-01-13T08:59:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "87766e7d061a", "message": "GC pause 1800 ms"}
+{"timestamp": "2026-01-13T09:00:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "4457045b4507", "message": "GC pause 1800 ms"}
+{"timestamp": "2026-01-13T09:01:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "a0aa0cbb99df", "message": "Image buffer count above expected"}
+{"timestamp": "2026-01-13T09:03:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "657b5db4b9cb", "message": "GC pause 1800 ms"}
+{"timestamp": "2026-01-13T09:04:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "fd30cee0ed41", "message": "Heap usage growing steadily: 82%"}
+{"timestamp": "2026-01-13T09:06:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "06ce09814ba1", "message": "GC pause 1800 ms"}
+{"timestamp": "2026-01-13T09:07:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "d554721cfb1f", "message": "Image buffer count above expected"}
+{"timestamp": "2026-01-13T09:08:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "99878aeda812", "message": "Image buffer count above expected"}
+{"timestamp": "2026-01-13T09:11:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "0d6ef4274f7b", "message": "GC pause 1800 ms"}
+{"timestamp": "2026-01-13T09:12:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "f26b4d7b7fba", "message": "Heap usage growing steadily: 82%"}
+{"timestamp": "2026-01-13T09:13:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "132d325048a0", "message": "Heap usage growing steadily: 82%"}
+{"timestamp": "2026-01-13T09:14:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "e271544aac94", "message": "Heap usage growing steadily: 82%"}
+{"timestamp": "2026-01-13T09:15:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "e017fef89c7c", "message": "Heap usage growing steadily: 82%"}
+{"timestamp": "2026-01-13T09:16:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "e1e0f4480908", "message": "Heap usage growing steadily: 82%"}
+{"timestamp": "2026-01-13T09:19:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "31b43a889a5c", "message": "GC pause 1800 ms"}
+{"timestamp": "2026-01-13T09:23:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "78472a4a43b7", "message": "GC pause 1800 ms"}
+{"timestamp": "2026-01-13T09:24:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "5df4b7ff7501", "message": "Heap usage growing steadily: 82%"}
+{"timestamp": "2026-01-13T09:26:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "2b66eb06f692", "message": "Image buffer count above expected"}
+{"timestamp": "2026-01-13T09:27:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "5ae01f544f39", "message": "Heap usage growing steadily: 82%"}
+{"timestamp": "2026-01-13T09:29:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "13d89a268713", "message": "Heap usage growing steadily: 82%"}
+{"timestamp": "2026-01-13T09:30:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "f1977f5cb286", "message": "Image buffer count above expected"}
+{"timestamp": "2026-01-13T09:31:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "ae28178b9819", "message": "Heap usage growing steadily: 82%"}
+{"timestamp": "2026-01-13T09:32:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "e7ddfe87f6f4", "message": "Image buffer count above expected"}
+{"timestamp": "2026-01-13T09:33:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "0c86d6b2deca", "message": "GC pause 1800 ms"}
+{"timestamp": "2026-01-13T09:34:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "d360ecc9ef51", "message": "GC pause 1800 ms"}
+{"timestamp": "2026-01-13T09:36:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "6ac4ea4bb863", "message": "Heap usage growing steadily: 82%"}
+{"timestamp": "2026-01-13T09:37:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "daa04dc9b766", "message": "Heap usage growing steadily: 82%"}
+{"timestamp": "2026-01-13T09:39:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "618befe504dc", "message": "Image buffer count above expected"}
+{"timestamp": "2026-01-13T09:41:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "6f606552b454", "message": "GC pause 1800 ms"}
+{"timestamp": "2026-01-13T09:42:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "fa5ac5ded3ff", "message": "GC pause 1800 ms"}
+{"timestamp": "2026-01-13T09:43:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "aba578ee2205", "message": "Heap usage growing steadily: 82%"}
+{"timestamp": "2026-01-13T09:45:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "cdc9133bc3d4", "message": "GC pause 1800 ms"}
+{"timestamp": "2026-01-13T09:46:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "0a7d7d0a82b5", "message": "Image buffer count above expected"}
+{"timestamp": "2026-01-13T09:47:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "f5e01902a13f", "message": "Image buffer count above expected"}
+{"timestamp": "2026-01-13T09:48:00", "level": "WARN", "service": "auth", "host": "auth-2", "trace_id": "cb663e3717de", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-13T09:49:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "86171ab86439", "message": "Image buffer count above expected"}
+{"timestamp": "2026-01-13T09:50:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "2cf30d23ae01", "message": "Heap usage growing steadily: 82%"}
+{"timestamp": "2026-01-13T09:51:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "d846c14d0d68", "message": "Heap usage growing steadily: 82%"}
+{"timestamp": "2026-01-13T09:52:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "c041c404b844", "message": "Image buffer count above expected"}
+{"timestamp": "2026-01-13T09:54:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "158b94b0e094", "message": "Heap usage growing steadily: 82%"}
+{"timestamp": "2026-01-13T09:56:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "c043278b1841", "message": "Image buffer count above expected"}
+{"timestamp": "2026-01-13T09:58:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "6bfc1c578f4a", "message": "Heap usage growing steadily: 82%"}
+{"timestamp": "2026-01-13T09:59:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "613c264ad8b3", "message": "Image buffer count above expected"}
+{"timestamp": "2026-01-13T10:01:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "fc856869dcf0", "message": "GC pause 1800 ms"}
+{"timestamp": "2026-01-13T10:06:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "72094989d049", "message": "Image buffer count above expected"}
+{"timestamp": "2026-01-13T10:07:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "13c857475a71", "message": "GC pause 1800 ms"}
+{"timestamp": "2026-01-13T10:08:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "f8c06246d160", "message": "Heap usage growing steadily: 82%"}
+{"timestamp": "2026-01-13T10:09:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "aa8339abfb14", "message": "Image buffer count above expected"}
+{"timestamp": "2026-01-13T10:10:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "6adb4323ba59", "message": "Heap usage growing steadily: 82%"}
+{"timestamp": "2026-01-13T10:13:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "89d2671f54ab", "message": "Image buffer count above expected"}
+{"timestamp": "2026-01-13T10:15:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "8af3888ec461", "message": "Heap usage growing steadily: 82%"}
+{"timestamp": "2026-01-13T10:18:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "027348465656", "message": "GC pause 1800 ms"}
+{"timestamp": "2026-01-13T10:19:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "391c8dc37459", "message": "Heap usage growing steadily: 82%"}
+{"timestamp": "2026-01-13T10:22:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "bef324b58843", "message": "GC pause 1800 ms"}
+{"timestamp": "2026-01-13T10:23:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "95cfd8adb142", "message": "Image buffer count above expected"}
+{"timestamp": "2026-01-13T10:24:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "b0c49e1b92e9", "message": "Heap usage growing steadily: 82%"}
+{"timestamp": "2026-01-13T10:25:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "5ba31b14d553", "message": "Image buffer count above expected"}
+{"timestamp": "2026-01-13T10:26:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "c36d78a24bec", "message": "GC pause 1800 ms"}
+{"timestamp": "2026-01-13T10:27:00", "level": "WARN", "service": "export", "host": "export-1", "trace_id": "317258d4d5b8", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-13T10:28:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "d9bda422e1ec", "message": "GC pause 1800 ms"}
+{"timestamp": "2026-01-13T10:29:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "3f97810b8e66", "message": "Heap usage growing steadily: 82%"}
+{"timestamp": "2026-01-13T10:30:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "084aa26ea36b", "message": "GC pause 1800 ms"}
+{"timestamp": "2026-01-13T10:37:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "e800f3cfbcf8", "message": "Heap usage growing steadily: 82%"}
+{"timestamp": "2026-01-13T10:39:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "2cddf2a3d5fd", "message": "Heap usage growing steadily: 82%"}
+{"timestamp": "2026-01-13T10:41:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "90c9294082f1", "message": "Image buffer count above expected"}
+{"timestamp": "2026-01-13T10:43:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "df29a7588d65", "message": "Image buffer count above expected"}
+{"timestamp": "2026-01-13T10:46:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "5aaf599f553d", "message": "Heap usage growing steadily: 82%"}
+{"timestamp": "2026-01-13T10:47:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "cd5790ab3f90", "message": "GC pause 1800 ms"}
+{"timestamp": "2026-01-13T10:49:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "34bb176894f4", "message": "Heap usage growing steadily: 82%"}
+{"timestamp": "2026-01-13T10:52:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "72053a34c97d", "message": "Image buffer count above expected"}
+{"timestamp": "2026-01-13T10:53:00", "level": "WARN", "service": "export", "host": "export-1", "trace_id": "f0ba0642d06a", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-13T10:53:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "3644ef80f2f3", "message": "Heap usage growing steadily: 82%"}
+{"timestamp": "2026-01-13T10:56:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "75fb53c89915", "message": "Heap usage growing steadily: 82%"}
+{"timestamp": "2026-01-13T10:57:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "6489d4daf5b5", "message": "GC pause 1800 ms"}
+{"timestamp": "2026-01-13T10:58:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "950615177708", "message": "Heap usage growing steadily: 82%"}
+{"timestamp": "2026-01-13T10:59:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "9de8f21d7d4d", "message": "Heap usage growing steadily: 82%"}
+{"timestamp": "2026-01-13T11:00:00", "level": "WARN", "service": "storage", "host": "storage-2", "trace_id": "6d0ed5585b34", "message": "Slow query detected: 725 ms"}
+{"timestamp": "2026-01-13T11:01:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "5433e0fb246e", "message": "GC pause 1800 ms"}
+{"timestamp": "2026-01-13T11:03:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "5f5e15cda416", "message": "Heap usage growing steadily: 82%"}
+{"timestamp": "2026-01-13T11:05:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "d1ae88b0043d", "message": "GC pause 1800 ms"}
+{"timestamp": "2026-01-13T11:06:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "5339090b9b07", "message": "Image buffer count above expected"}
+{"timestamp": "2026-01-13T11:08:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "f93673250b56", "message": "GC pause 1800 ms"}
+{"timestamp": "2026-01-13T11:10:00", "level": "WARN", "service": "storage", "host": "storage-2", "trace_id": "dbe67b134200", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-13T11:10:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "454708f05692", "message": "Heap usage growing steadily: 82%"}
+{"timestamp": "2026-01-13T11:11:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "35b25e999ea5", "message": "Image buffer count above expected"}
+{"timestamp": "2026-01-13T11:13:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "aec7363958c0", "message": "Heap usage growing steadily: 82%"}
+{"timestamp": "2026-01-13T11:14:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "ae8202aacd28", "message": "Heap usage growing steadily: 82%"}
+{"timestamp": "2026-01-13T11:17:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "f3e7cb10f010", "message": "GC pause 1800 ms"}
+{"timestamp": "2026-01-13T11:18:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "5d70c37f91d5", "message": "Heap usage growing steadily: 82%"}
+{"timestamp": "2026-01-13T11:19:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "d7aee45edae0", "message": "GC pause 1800 ms"}
+{"timestamp": "2026-01-13T11:21:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "63621cabeac8", "message": "GC pause 1800 ms"}
+{"timestamp": "2026-01-13T11:23:00", "level": "WARN", "service": "storage", "host": "storage-2", "trace_id": "ab10086f9b35", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-13T11:24:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "324bccf70c5c", "message": "GC pause 1800 ms"}
+{"timestamp": "2026-01-13T11:25:00", "level": "WARN", "service": "storage", "host": "storage-2", "trace_id": "eb090083cc7c", "message": "Slow query detected: 754 ms"}
+{"timestamp": "2026-01-13T11:26:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "a32da576dbf7", "message": "Image buffer count above expected"}
+{"timestamp": "2026-01-13T11:27:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "2a2d119da6ef", "message": "GC pause 1800 ms"}
+{"timestamp": "2026-01-13T11:28:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "830b37bc278e", "message": "GC pause 1800 ms"}
+{"timestamp": "2026-01-13T11:29:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "2d32ebff1eb1", "message": "GC pause 1800 ms"}
+{"timestamp": "2026-01-13T11:30:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "be962db5d820", "message": "Heap usage growing steadily: 82%"}
+{"timestamp": "2026-01-13T11:32:00", "level": "WARN", "service": "storage", "host": "storage-1", "trace_id": "bc6d54f773b2", "message": "Slow query detected: 476 ms"}
+{"timestamp": "2026-01-13T11:32:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "0a283611e536", "message": "GC pause 1800 ms"}
+{"timestamp": "2026-01-13T11:34:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "c9ab85c2e889", "message": "Heap usage growing steadily: 82%"}
+{"timestamp": "2026-01-13T11:38:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "1d1253a0a9f8", "message": "Image buffer count above expected"}
+{"timestamp": "2026-01-13T11:40:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "a95010900c5c", "message": "GC pause 1800 ms"}
+{"timestamp": "2026-01-13T11:43:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "6c774e978788", "message": "Image buffer count above expected"}
+{"timestamp": "2026-01-13T11:44:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "9f8321de5224", "message": "Image buffer count above expected"}
+{"timestamp": "2026-01-13T11:45:00", "level": "WARN", "service": "storage", "host": "storage-1", "trace_id": "696c4af34f9e", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-13T11:47:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "230ac4e14f53", "message": "Image buffer count above expected"}
+{"timestamp": "2026-01-13T11:51:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "2d85a3bc17a2", "message": "Image buffer count above expected"}
+{"timestamp": "2026-01-13T11:52:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "b2aecc75e7b1", "message": "GC pause 1800 ms"}
+{"timestamp": "2026-01-13T11:55:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "0b43fe32732e", "message": "GC pause 1800 ms"}
+{"timestamp": "2026-01-13T11:56:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "0486171cc875", "message": "Heap usage growing steadily: 82%"}
+{"timestamp": "2026-01-13T11:58:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "6d3a2775c047", "message": "Image buffer count above expected"}
+{"timestamp": "2026-01-13T11:59:00", "level": "ERROR", "service": "viewer", "host": "viewer-1", "trace_id": "ef9f22d17d80", "message": "Heap usage growing steadily: 82%"}
+{"timestamp": "2026-01-13T12:47:00", "level": "WARN", "service": "viewer", "host": "viewer-1", "trace_id": "05207d674155", "message": "Slow query detected: 487 ms"}
+{"timestamp": "2026-01-13T13:17:00", "level": "WARN", "service": "viewer", "host": "viewer-2", "trace_id": "0213ecf622ae", "message": "Slow query detected: 111 ms"}
+{"timestamp": "2026-01-13T13:17:00", "level": "WARN", "service": "auth", "host": "auth-1", "trace_id": "b4c9884b73b8", "message": "Slow query detected: 239 ms"}
+{"timestamp": "2026-01-13T13:38:00", "level": "WARN", "service": "storage", "host": "storage-2", "trace_id": "a80b6e25506d", "message": "Slow query detected: 846 ms"}
+{"timestamp": "2026-01-13T14:31:00", "level": "WARN", "service": "storage", "host": "storage-2", "trace_id": "7b9298714434", "message": "Slow query detected: 474 ms"}
+{"timestamp": "2026-01-13T14:37:00", "level": "WARN", "service": "export", "host": "export-1", "trace_id": "26d5f7338bf7", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-13T14:45:00", "level": "WARN", "service": "auth", "host": "auth-1", "trace_id": "ce192ca34af5", "message": "Slow query detected: 784 ms"}
+{"timestamp": "2026-01-13T15:23:00", "level": "WARN", "service": "storage", "host": "storage-2", "trace_id": "65f581e246e8", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-13T15:46:00", "level": "WARN", "service": "export", "host": "export-2", "trace_id": "632f25e2e247", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-13T15:59:00", "level": "WARN", "service": "auth", "host": "auth-2", "trace_id": "cdd41daf173a", "message": "Slow query detected: 716 ms"}
+{"timestamp": "2026-01-13T16:50:00", "level": "WARN", "service": "viewer", "host": "viewer-2", "trace_id": "d0002c103694", "message": "Slow query detected: 246 ms"}
+{"timestamp": "2026-01-13T17:26:00", "level": "WARN", "service": "auth", "host": "auth-2", "trace_id": "91e8b4d5d187", "message": "Slow query detected: 185 ms"}
+{"timestamp": "2026-01-13T17:36:00", "level": "WARN", "service": "viewer", "host": "viewer-2", "trace_id": "32557ad8124c", "message": "Slow query detected: 780 ms"}
+{"timestamp": "2026-01-13T17:42:00", "level": "WARN", "service": "viewer", "host": "viewer-2", "trace_id": "6438de777f49", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-13T17:46:00", "level": "WARN", "service": "auth", "host": "auth-1", "trace_id": "ea63abe43936", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-13T18:07:00", "level": "WARN", "service": "viewer", "host": "viewer-2", "trace_id": "fc8b946eaf0d", "message": "Slow query detected: 794 ms"}
+{"timestamp": "2026-01-13T18:25:00", "level": "WARN", "service": "viewer", "host": "viewer-1", "trace_id": "919cc63cf0f0", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-13T18:36:00", "level": "WARN", "service": "export", "host": "export-1", "trace_id": "58cacfdeb25f", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-13T18:38:00", "level": "WARN", "service": "viewer", "host": "viewer-1", "trace_id": "25cf5228e333", "message": "Slow query detected: 479 ms"}
+{"timestamp": "2026-01-13T18:59:00", "level": "WARN", "service": "viewer", "host": "viewer-1", "trace_id": "3d21aaa62a0d", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-13T19:29:00", "level": "WARN", "service": "export", "host": "export-1", "trace_id": "d8e33e7e2246", "message": "Slow query detected: 327 ms"}
+{"timestamp": "2026-01-13T21:53:00", "level": "WARN", "service": "viewer", "host": "viewer-1", "trace_id": "33664f5ef787", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-13T22:22:00", "level": "WARN", "service": "export", "host": "export-2", "trace_id": "dc87d3b7d915", "message": "Slow query detected: 649 ms"}
+{"timestamp": "2026-01-13T22:46:00", "level": "WARN", "service": "export", "host": "export-1", "trace_id": "ea65d1764471", "message": "Slow query detected: 334 ms"}
+{"timestamp": "2026-01-13T22:58:00", "level": "WARN", "service": "storage", "host": "storage-1", "trace_id": "04efb654b92e", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-13T23:53:00", "level": "WARN", "service": "viewer", "host": "viewer-1", "trace_id": "6d7f40515bfe", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-14T00:13:00", "level": "WARN", "service": "viewer", "host": "viewer-2", "trace_id": "15424b78c9b5", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-14T00:35:00", "level": "WARN", "service": "auth", "host": "auth-2", "trace_id": "4cb20783a8de", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-14T00:44:00", "level": "WARN", "service": "viewer", "host": "viewer-1", "trace_id": "5a61529be094", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-14T01:19:00", "level": "WARN", "service": "storage", "host": "storage-1", "trace_id": "55e266020c62", "message": "Slow query detected: 837 ms"}
+{"timestamp": "2026-01-14T01:23:00", "level": "WARN", "service": "storage", "host": "storage-2", "trace_id": "cf16a0906a9e", "message": "Slow query detected: 295 ms"}
+{"timestamp": "2026-01-14T01:34:00", "level": "WARN", "service": "viewer", "host": "viewer-2", "trace_id": "6e3ab90a3e09", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-14T01:38:00", "level": "WARN", "service": "auth", "host": "auth-2", "trace_id": "93f409e13e0d", "message": "Slow query detected: 537 ms"}
+{"timestamp": "2026-01-14T01:45:00", "level": "WARN", "service": "export", "host": "export-2", "trace_id": "5e4643349a71", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-14T02:01:00", "level": "WARN", "service": "auth", "host": "auth-2", "trace_id": "cb71687ce8fc", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-14T02:23:00", "level": "WARN", "service": "export", "host": "export-1", "trace_id": "d43197bcc67c", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-14T04:03:00", "level": "WARN", "service": "viewer", "host": "viewer-1", "trace_id": "1f5a4134623c", "message": "Slow query detected: 449 ms"}
+{"timestamp": "2026-01-14T04:19:00", "level": "WARN", "service": "storage", "host": "storage-1", "trace_id": "88b73a2a7d81", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-14T05:14:00", "level": "WARN", "service": "export", "host": "export-2", "trace_id": "387bb3f7e235", "message": "Slow query detected: 423 ms"}
+{"timestamp": "2026-01-14T05:15:00", "level": "WARN", "service": "storage", "host": "storage-1", "trace_id": "21d6ad83f407", "message": "Slow query detected: 153 ms"}
+{"timestamp": "2026-01-14T07:22:00", "level": "WARN", "service": "auth", "host": "auth-2", "trace_id": "773404d7a03b", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-14T07:30:00", "level": "WARN", "service": "export", "host": "export-1", "trace_id": "55ffd93a7d2d", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-14T07:33:00", "level": "WARN", "service": "viewer", "host": "viewer-1", "trace_id": "b7b08e7fdfc9", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-14T08:13:00", "level": "WARN", "service": "export", "host": "export-2", "trace_id": "8fc0ba7f916f", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-14T08:19:00", "level": "WARN", "service": "export", "host": "export-2", "trace_id": "6d1f176f8e21", "message": "Slow query detected: 463 ms"}
+{"timestamp": "2026-01-14T08:41:00", "level": "WARN", "service": "storage", "host": "storage-1", "trace_id": "76a92d43f7fe", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-14T09:00:00", "level": "WARN", "service": "storage", "host": "storage-1", "trace_id": "45eb5cffcf99", "message": "Slow query detected: 455 ms"}
+{"timestamp": "2026-01-14T09:31:00", "level": "WARN", "service": "storage", "host": "storage-1", "trace_id": "406daa71d791", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-14T11:03:00", "level": "WARN", "service": "auth", "host": "auth-2", "trace_id": "24373e8054cb", "message": "Slow query detected: 815 ms"}
+{"timestamp": "2026-01-14T11:25:00", "level": "WARN", "service": "export", "host": "export-2", "trace_id": "3d4c8c93a9fb", "message": "Slow query detected: 55 ms"}
+{"timestamp": "2026-01-14T11:32:00", "level": "WARN", "service": "export", "host": "export-1", "trace_id": "a7533e06dae9", "message": "Slow query detected: 95 ms"}
+{"timestamp": "2026-01-14T12:10:00", "level": "WARN", "service": "storage", "host": "storage-1", "trace_id": "efe101c508c0", "message": "Slow query detected: 64 ms"}
+{"timestamp": "2026-01-14T13:49:00", "level": "WARN", "service": "auth", "host": "auth-1", "trace_id": "9754a457dd13", "message": "Slow query detected: 444 ms"}
+{"timestamp": "2026-01-14T14:18:00", "level": "WARN", "service": "auth", "host": "auth-1", "trace_id": "d422e5b241f4", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-14T14:34:00", "level": "WARN", "service": "export", "host": "export-2", "trace_id": "1df4e4827d99", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-14T16:50:00", "level": "WARN", "service": "viewer", "host": "viewer-1", "trace_id": "eccebea1774f", "message": "Slow query detected: 693 ms"}
+{"timestamp": "2026-01-14T16:52:00", "level": "WARN", "service": "export", "host": "export-2", "trace_id": "c8991fd96821", "message": "Slow query detected: 894 ms"}
+{"timestamp": "2026-01-14T17:23:00", "level": "WARN", "service": "viewer", "host": "viewer-2", "trace_id": "207a46016cb7", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-14T17:26:00", "level": "WARN", "service": "export", "host": "export-1", "trace_id": "b28cdf44d3c4", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-14T17:58:00", "level": "WARN", "service": "export", "host": "export-1", "trace_id": "3cd7947f3672", "message": "Slow query detected: 572 ms"}
+{"timestamp": "2026-01-14T18:38:00", "level": "WARN", "service": "export", "host": "export-1", "trace_id": "c3a7f8e822ab", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-14T18:53:00", "level": "WARN", "service": "export", "host": "export-1", "trace_id": "e38640aa5b8a", "message": "Slow query detected: 831 ms"}
+{"timestamp": "2026-01-14T19:07:00", "level": "WARN", "service": "auth", "host": "auth-2", "trace_id": "ee60e282bc29", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-14T19:35:00", "level": "WARN", "service": "auth", "host": "auth-1", "trace_id": "c29a0515b4c5", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-14T19:40:00", "level": "WARN", "service": "auth", "host": "auth-2", "trace_id": "ff2dd9ab32c7", "message": "Slow query detected: 686 ms"}
+{"timestamp": "2026-01-14T20:01:00", "level": "WARN", "service": "export", "host": "export-2", "trace_id": "4a10014c2640", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-14T22:45:00", "level": "WARN", "service": "viewer", "host": "viewer-1", "trace_id": "a3bc3b770639", "message": "Retrying upstream call"}
+{"timestamp": "2026-01-14T23:20:00", "level": "WARN", "service": "export", "host": "export-1", "trace_id": "6348e4dabbac", "message": "Slow query detected: 428 ms"}

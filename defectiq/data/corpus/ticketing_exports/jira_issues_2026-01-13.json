@@ -1,0 +1,505 @@
+{
+  "issues": [
+    {
+      "key": "ENG-2001",
+      "defect_id": "DEF-1042",
+      "summary": "Export of large studies times out after 120 seconds",
+      "status": "In Progress",
+      "assignee": "Asha Verma",
+      "reporter": "Ananya Das",
+      "created": "2026-01-04",
+      "component": "export",
+      "labels": [
+        "performance",
+        "high"
+      ],
+      "description": "Export of large studies times out after 120 seconds. Observed on release 4.2.0 in the export service. Frequency: intermittent (about 1 in 10 attempts). Workaround: none known.",
+      "comments": [
+        {
+          "author": "Rohan Mehta",
+          "created": "2026-01-04",
+          "body": "Investigating. Checking recent releases and logs."
+        },
+        {
+          "author": "Dev Patel",
+          "created": "2026-01-04",
+          "body": "Seen on release 4.2.0. Linking to runbook if applicable."
+        }
+      ],
+      "issuelinks": [
+        {
+          "type": "relates to",
+          "key": "INC-001"
+        }
+      ]
+    },
+    {
+      "key": "ENG-2002",
+      "defect_id": "DEF-1055",
+      "summary": "Viewer crashes with null pointer exception when opening studies",
+      "status": "Open",
+      "assignee": "Rohan Mehta",
+      "reporter": "Asha Verma",
+      "created": "2026-01-08",
+      "component": "viewer",
+      "labels": [
+        "crash",
+        "critical"
+      ],
+      "description": "Viewer crashes with null pointer exception when opening studies. Observed on release 4.2.1 in the viewer service. Frequency: only under heavy load. Workaround: restart the application.",
+      "comments": [
+        {
+          "author": "Dev Patel",
+          "created": "2026-01-08",
+          "body": "Investigating. Checking recent releases and logs."
+        },
+        {
+          "author": "Ananya Das",
+          "created": "2026-01-08",
+          "body": "Seen on release 4.2.1. Linking to runbook if applicable."
+        }
+      ],
+      "issuelinks": [
+        {
+          "type": "relates to",
+          "key": "INC-002"
+        }
+      ]
+    },
+    {
+      "key": "ENG-2003",
+      "defect_id": "DEF-1061",
+      "summary": "Uploads fail with no space left on device",
+      "status": "Open",
+      "assignee": "Dev Patel",
+      "reporter": "Ananya Das",
+      "created": "2026-01-10",
+      "component": "storage",
+      "labels": [
+        "data",
+        "high"
+      ],
+      "description": "Uploads fail with no space left on device. Observed on release 4.2.1 in the storage service. Frequency: every time. Workaround: none known.",
+      "comments": [
+        {
+          "author": "Ananya Das",
+          "created": "2026-01-10",
+          "body": "Investigating. Checking recent releases and logs."
+        },
+        {
+          "author": "Vikram Shah",
+          "created": "2026-01-10",
+          "body": "Seen on release 4.2.1. Linking to runbook if applicable."
+        }
+      ],
+      "issuelinks": [
+        {
+          "type": "relates to",
+          "key": "INC-003"
+        }
+      ]
+    },
+    {
+      "key": "ENG-2004",
+      "defect_id": "DEF-1070",
+      "summary": "Login latency above SLO during morning peak",
+      "status": "Closed",
+      "assignee": "Ananya Das",
+      "reporter": "Ananya Das",
+      "created": "2026-01-12",
+      "component": "auth",
+      "labels": [
+        "performance",
+        "high"
+      ],
+      "description": "Login latency above SLO during morning peak. Observed on release 4.2.1 in the auth service. Frequency: only under heavy load. Workaround: none known.",
+      "comments": [
+        {
+          "author": "Vikram Shah",
+          "created": "2026-01-12",
+          "body": "Investigating. Checking recent releases and logs."
+        },
+        {
+          "author": "Asha Verma",
+          "created": "2026-01-12",
+          "body": "Seen on release 4.2.1. Linking to runbook if applicable."
+        }
+      ],
+      "issuelinks": [
+        {
+          "type": "relates to",
+          "key": "INC-004"
+        }
+      ]
+    },
+    {
+      "key": "ENG-2005",
+      "defect_id": "DEF-1078",
+      "summary": "viewer-1 memory grows steadily until restart",
+      "status": "Closed",
+      "assignee": "Vikram Shah",
+      "reporter": "Asha Verma",
+      "created": "2026-01-13",
+      "component": "viewer",
+      "labels": [
+        "performance",
+        "medium"
+      ],
+      "description": "viewer-1 memory grows steadily until restart. Observed on release 4.2.1 in the viewer service. Frequency: only under heavy load. Workaround: none known.",
+      "comments": [
+        {
+          "author": "Asha Verma",
+          "created": "2026-01-13",
+          "body": "Investigating. Checking recent releases and logs."
+        },
+        {
+          "author": "Rohan Mehta",
+          "created": "2026-01-13",
+          "body": "Seen on release 4.2.1. Linking to runbook if applicable."
+        }
+      ],
+      "issuelinks": [
+        {
+          "type": "relates to",
+          "key": "INC-005"
+        }
+      ]
+    },
+    {
+      "key": "ENG-2006",
+      "defect_id": "DEF-1043",
+      "summary": "Session token visible in debug logs",
+      "status": "In Progress",
+      "assignee": "Asha Verma",
+      "reporter": "Vikram Shah",
+      "created": "2025-12-09",
+      "component": "auth",
+      "labels": [
+        "security",
+        "critical"
+      ],
+      "description": "Session token visible in debug logs. Observed on release 4.2.1 in the auth service. Frequency: only under heavy load. Workaround: none known.",
+      "comments": [
+        {
+          "author": "Rohan Mehta",
+          "created": "2025-12-09",
+          "body": "Investigating. Checking recent releases and logs."
+        },
+        {
+          "author": "Dev Patel",
+          "created": "2025-12-09",
+          "body": "Seen on release 4.2.1. Linking to runbook if applicable."
+        }
+      ],
+      "issuelinks": []
+    },
+    {
+      "key": "ENG-2007",
+      "defect_id": "DEF-1003",
+      "summary": "Session token visible in debug logs",
+      "status": "In Progress",
+      "assignee": "Rohan Mehta",
+      "reporter": "Dev Patel",
+      "created": "2026-01-05",
+      "component": "auth",
+      "labels": [
+        "security",
+        "high"
+      ],
+      "description": "Session token visible in debug logs. Observed on release 4.1.0 in the auth service. Frequency: intermittent (about 1 in 10 attempts). Workaround: restart the application.",
+      "comments": [
+        {
+          "author": "Dev Patel",
+          "created": "2026-01-05",
+          "body": "Investigating. Checking recent releases and logs."
+        },
+        {
+          "author": "Ananya Das",
+          "created": "2026-01-05",
+          "body": "Seen on release 4.1.0. Linking to runbook if applicable."
+        }
+      ],
+      "issuelinks": []
+    },
+    {
+      "key": "ENG-2008",
+      "defect_id": "DEF-1009",
+      "summary": "Export takes longer than 10 minutes",
+      "status": "In Progress",
+      "assignee": "Dev Patel",
+      "reporter": "Dev Patel",
+      "created": "2025-12-28",
+      "component": "export",
+      "labels": [
+        "performance",
+        "medium"
+      ],
+      "description": "Export takes longer than 10 minutes. Observed on release 4.2.1 in the export service. Frequency: only under heavy load. Workaround: none known.",
+      "comments": [
+        {
+          "author": "Ananya Das",
+          "created": "2025-12-28",
+          "body": "Investigating. Checking recent releases and logs."
+        },
+        {
+          "author": "Vikram Shah",
+          "created": "2025-12-28",
+          "body": "Seen on release 4.2.1. Linking to runbook if applicable."
+        }
+      ],
+      "issuelinks": []
+    },
+    {
+      "key": "ENG-2009",
+      "defect_id": "DEF-1006",
+      "summary": "Wrong icon shown for the annotation tool",
+      "status": "Resolved",
+      "assignee": "Ananya Das",
+      "reporter": "Vikram Shah",
+      "created": "2025-12-06",
+      "component": "viewer",
+      "labels": [
+        "ui",
+        "low"
+      ],
+      "description": "Wrong icon shown for the annotation tool. Observed on release 4.1.0 in the viewer service. Frequency: intermittent (about 1 in 10 attempts). Workaround: none known.",
+      "comments": [
+        {
+          "author": "Vikram Shah",
+          "created": "2025-12-06",
+          "body": "Investigating. Checking recent releases and logs."
+        },
+        {
+          "author": "Asha Verma",
+          "created": "2025-12-06",
+          "body": "Seen on release 4.1.0. Linking to runbook if applicable."
+        }
+      ],
+      "issuelinks": []
+    },
+    {
+      "key": "ENG-2010",
+      "defect_id": "DEF-1012",
+      "summary": "Typo in installer text",
+      "status": "Resolved",
+      "assignee": "Vikram Shah",
+      "reporter": "Vikram Shah",
+      "created": "2025-12-16",
+      "component": "viewer",
+      "labels": [
+        "other",
+        "low"
+      ],
+      "description": "Typo in installer text. Observed on release 4.2.0 in the viewer service. Frequency: only under heavy load. Workaround: none known.",
+      "comments": [
+        {
+          "author": "Asha Verma",
+          "created": "2025-12-16",
+          "body": "Investigating. Checking recent releases and logs."
+        },
+        {
+          "author": "Rohan Mehta",
+          "created": "2025-12-16",
+          "body": "Seen on release 4.2.0. Linking to runbook if applicable."
+        }
+      ],
+      "issuelinks": []
+    },
+    {
+      "key": "ENG-2011",
+      "defect_id": "DEF-1044",
+      "summary": "Patient age shown incorrectly after import",
+      "status": "In Progress",
+      "assignee": "Asha Verma",
+      "reporter": "Ananya Das",
+      "created": "2025-12-06",
+      "component": "storage",
+      "labels": [
+        "data",
+        "medium"
+      ],
+      "description": "Patient age shown incorrectly after import. Observed on release 4.2.1 in the storage service. Frequency: every time. Workaround: none known.",
+      "comments": [
+        {
+          "author": "Rohan Mehta",
+          "created": "2025-12-06",
+          "body": "Investigating. Checking recent releases and logs."
+        },
+        {
+          "author": "Dev Patel",
+          "created": "2025-12-06",
+          "body": "Seen on release 4.2.1. Linking to runbook if applicable."
+        }
+      ],
+      "issuelinks": []
+    },
+    {
+      "key": "ENG-2012",
+      "defect_id": "DEF-1035",
+      "summary": "Slice scrolling lags on a 4K monitor",
+      "status": "In Progress",
+      "assignee": "Rohan Mehta",
+      "reporter": "Vikram Shah",
+      "created": "2025-12-09",
+      "component": "export",
+      "labels": [
+        "performance",
+        "high"
+      ],
+      "description": "Slice scrolling lags on a 4K monitor. Observed on release 4.1.0 in the export service. Frequency: every time. Workaround: restart the application.",
+      "comments": [
+        {
+          "author": "Dev Patel",
+          "created": "2025-12-09",
+          "body": "Investigating. Checking recent releases and logs."
+        },
+        {
+          "author": "Ananya Das",
+          "created": "2025-12-09",
+          "body": "Seen on release 4.1.0. Linking to runbook if applicable."
+        }
+      ],
+      "issuelinks": []
+    },
+    {
+      "key": "ENG-2013",
+      "defect_id": "DEF-1036",
+      "summary": "Licence banner shown twice",
+      "status": "Closed",
+      "assignee": "Dev Patel",
+      "reporter": "Dev Patel",
+      "created": "2026-01-06",
+      "component": "viewer",
+      "labels": [
+        "other",
+        "low"
+      ],
+      "description": "Licence banner shown twice. Observed on release 4.2.0 in the viewer service. Frequency: every time. Workaround: retry after a few minutes.",
+      "comments": [
+        {
+          "author": "Ananya Das",
+          "created": "2026-01-06",
+          "body": "Investigating. Checking recent releases and logs."
+        },
+        {
+          "author": "Vikram Shah",
+          "created": "2026-01-06",
+          "body": "Seen on release 4.2.0. Linking to runbook if applicable."
+        }
+      ],
+      "issuelinks": []
+    },
+    {
+      "key": "ENG-2014",
+      "defect_id": "DEF-1052",
+      "summary": "Password reset link does not expire",
+      "status": "Open",
+      "assignee": "Ananya Das",
+      "reporter": "Ananya Das",
+      "created": "2025-12-21",
+      "component": "auth",
+      "labels": [
+        "security",
+        "critical"
+      ],
+      "description": "Password reset link does not expire. Observed on release 4.2.1 in the auth service. Frequency: every time. Workaround: none known.",
+      "comments": [
+        {
+          "author": "Vikram Shah",
+          "created": "2025-12-21",
+          "body": "Investigating. Checking recent releases and logs."
+        },
+        {
+          "author": "Asha Verma",
+          "created": "2025-12-21",
+          "body": "Seen on release 4.2.1. Linking to runbook if applicable."
+        }
+      ],
+      "issuelinks": []
+    },
+    {
+      "key": "ENG-2015",
+      "defect_id": "DEF-1072",
+      "summary": "Null pointer exception when closing the viewer",
+      "status": "Open",
+      "assignee": "Vikram Shah",
+      "reporter": "Asha Verma",
+      "created": "2025-12-07",
+      "component": "viewer",
+      "labels": [
+        "crash",
+        "critical"
+      ],
+      "description": "Null pointer exception when closing the viewer. Observed on release 4.1.0 in the viewer service. Frequency: reported once by a single user. Workaround: use the previous release.",
+      "comments": [
+        {
+          "author": "Asha Verma",
+          "created": "2025-12-07",
+          "body": "Investigating. Checking recent releases and logs."
+        },
+        {
+          "author": "Rohan Mehta",
+          "created": "2025-12-07",
+          "body": "Seen on release 4.1.0. Linking to runbook if applicable."
+        }
+      ],
+      "issuelinks": []
+    },
+    {
+      "key": "ENG-2016",
+      "defect_id": "DEF-1031",
+      "summary": "Search results page is slow with many studies",
+      "status": "Resolved",
+      "assignee": "Asha Verma",
+      "reporter": "Dev Patel",
+      "created": "2025-12-23",
+      "component": "viewer",
+      "labels": [
+        "performance",
+        "high"
+      ],
+      "description": "Search results page is slow with many studies. Observed on release 4.2.1 in the viewer service. Frequency: reported once by a single user. Workaround: use the previous release.",
+      "comments": [
+        {
+          "author": "Rohan Mehta",
+          "created": "2025-12-23",
+          "body": "Investigating. Checking recent releases and logs."
+        },
+        {
+          "author": "Dev Patel",
+          "created": "2025-12-23",
+          "body": "Seen on release 4.2.1. Linking to runbook if applicable."
+        }
+      ],
+      "issuelinks": []
+    },
+    {
+      "key": "ENG-2017",
+      "defect_id": "DEF-1067",
+      "summary": "Licence banner shown twice",
+      "status": "In Progress",
+      "assignee": "Rohan Mehta",
+      "reporter": "Ananya Das",
+      "created": "2026-01-07",
+      "component": "viewer",
+      "labels": [
+        "other",
+        "low"
+      ],
+      "description": "Licence banner shown twice. Observed on release 4.1.0 in the viewer service. Frequency: reported once by a single user. Workaround: retry after a few minutes.",
+      "comments": [
+        {
+          "author": "Dev Patel",
+          "created": "2026-01-07",
+          "body": "Investigating. Checking recent releases and logs."
+        },
+        {
+          "author": "Ananya Das",
+          "created": "2026-01-07",
+          "body": "Seen on release 4.1.0. Linking to runbook if applicable."
+        }
+      ],
+      "issuelinks": []
+    }
+  ]
+}

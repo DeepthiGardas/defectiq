@@ -1,0 +1,11 @@
+Mtg notes - 12 Jan 2O26 (scanned)
+Att: Asha, Dev, Ananya
+
+Topic: auth slownes this morn-
+ing. Cache hit ratio was very
+low (97% misses).
+
+Decision: Dev Patel to raise DB pool from 50 to 120 and
+Ananya to add jitter to cache TTL (AI-107).
+
+N0TE: next review fri.

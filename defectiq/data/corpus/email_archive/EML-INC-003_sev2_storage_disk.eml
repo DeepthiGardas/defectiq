@@ -1,0 +1,13 @@
+From: vikram.shah@example.com
+To: eng-oncall@example.com
+Subject: [SEV2] storage-2 disk almost full - INC-003
+Date: Sat, 10 Jan 2026 02:14:00 -0000
+Message-ID: <inc003-1@example.com>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+storage-2 is at 98% disk usage and writes are failing. Failing writes over to=
+ storage-1 and purging temporary objects.
+
+Vikram

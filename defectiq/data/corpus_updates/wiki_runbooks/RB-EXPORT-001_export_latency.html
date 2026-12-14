@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Export Latency Runbook</title>
+<meta name="author" content="Asha Verma">
+</head>
+<body>
+<h1>Export Latency Runbook</h1>
+<h2>Document control</h2>
+<table border="1" cellpadding="4">
+<tr><th>Field</th><th>Value</th></tr>
+<tr><td>Document ID</td><td>RB-EXPORT-001</td></tr>
+<tr><td>Version</td><td>2.0</td></tr>
+<tr><td>Owner</td><td>Asha Verma</td></tr>
+<tr><td>Department</td><td>Engineering</td></tr>
+<tr><td>Classification</td><td>engineering</td></tr>
+<tr><td>Last updated</td><td>2026-01-22</td></tr>
+</table>
+<h2>Trigger</h2>
+<p>Trigger when export p95 latency is above 1200 ms for 10 minutes.</p>
+<h2>Diagnosis and mitigation steps</h2>
+<ol>
+<li>Check export_queue_depth on the export dashboard.</li>
+<li>Enable the streaming export flag: export.streaming=true.</li>
+<li>Scale export workers from 2 to 6.</li>
+<li>If worker memory is above 90%, restart workers one at a time.</li>
+<li>Confirm p95 latency is back under 1200 ms.</li>
+</ol>
+<h2>Escalation</h2>
+<table border="1" cellpadding="4">
+<tr><th>Severity</th><th>Page</th><th>Acknowledge within</th></tr>
+<tr><td>SEV2</td><td>Primary on-call</td><td>15 minutes</td></tr>
+</table>
+</body>
+</html>

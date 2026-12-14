@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Viewer Crash Burst Runbook</title>
+<meta name="author" content="Asha Verma">
+</head>
+<body>
+<h1>Viewer Crash Burst Runbook</h1>
+<h2>Document control</h2>
+<table border="1" cellpadding="4">
+<tr><th>Field</th><th>Value</th></tr>
+<tr><td>Document ID</td><td>RB-VIEWER-002</td></tr>
+<tr><td>Version</td><td>1.0</td></tr>
+<tr><td>Owner</td><td>Asha Verma</td></tr>
+<tr><td>Department</td><td>Engineering</td></tr>
+<tr><td>Classification</td><td>engineering</td></tr>
+<tr><td>Last updated</td><td>2025-12-05</td></tr>
+</table>
+<h2>Trigger</h2>
+<p>Trigger when the viewer error rate is above 5% for 5 minutes.</p>
+<h2>Diagnosis and mitigation steps</h2>
+<ol>
+<li>Check whether a viewer release went out in the last 24 hours.</li>
+<li>If yes, roll back with: deploy rollback viewer --to previous.</li>
+<li>Collect crash dumps from /var/crash/viewer.</li>
+<li>Page the engineering manager for SEV1.</li>
+<li>Post a customer update within 20 minutes.</li>
+</ol>
+<h2>Escalation</h2>
+<table border="1" cellpadding="4">
+<tr><th>Severity</th><th>Page</th><th>Acknowledge within</th></tr>
+<tr><td>SEV1</td><td>Primary on-call and engineering manager</td><td>5 minutes</td></tr>
+</table>
+</body>
+</html>

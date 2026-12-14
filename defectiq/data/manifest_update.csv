@@ -1,0 +1,6 @@
+doc_id,title,file_path,source_system,file_type,department,access_level,allowed_roles,doc_date,version,author,related_incident,action,set
+HR-204,Remote Work Policy,corpus_updates/sharepoint_policies/HR-204_remote_work_policy.docx,sharepoint_policies,docx,HR,internal,employee;engineer;hr;finance;security;admin,2026-01-20,2.0,Priya Nair,,update,update
+FIN-101,Expense Reimbursement Policy,corpus_updates/sharepoint_policies/FIN-101_expense_policy.docx,sharepoint_policies,docx,Finance,internal,employee;engineer;hr;finance;security;admin,2026-01-20,2.0,Karthik Rao,,update,update
+RB-EXPORT-001,Export Latency Runbook,corpus_updates/wiki_runbooks/RB-EXPORT-001_export_latency.html,wiki_runbooks,html,Engineering,engineering,engineer;security;admin,2026-01-22,2.0,Asha Verma,INC-001,update,update
+ARCH-006,Caching Strategy,corpus_updates/wiki_architecture/ARCH-006_caching_strategy.md,wiki_architecture,md,Engineering,engineering,engineer;security;admin,2026-01-25,1.0,Rohan Mehta,,new,update
+REL-4.1.0,Release Notes 4.1.0,corpus/release_notes/REL-4.1.0_release_notes.txt,release_notes,txt,Engineering,internal,employee;engineer;hr;finance;security;admin,2026-01-25,4.1.0,Rohan Mehta,,delete,update

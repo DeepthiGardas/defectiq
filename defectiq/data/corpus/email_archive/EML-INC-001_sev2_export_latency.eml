@@ -1,0 +1,13 @@
+From: asha.verma@example.com
+To: eng-oncall@example.com
+Subject: [SEV2] Export latency high - INC-001
+Date: Sun, 04 Jan 2026 14:13:00 -0000
+Message-ID: <inc001-1@example.com>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Export p95 latency is above 1500 ms. Following RB-EXPORT-001. Next step: enab=
+le export.streaming=3Dtrue and scale workers.
+
+Asha

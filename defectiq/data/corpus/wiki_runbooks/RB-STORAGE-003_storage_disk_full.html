@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Storage Disk Full Runbook</title>
+<meta name="author" content="Asha Verma">
+</head>
+<body>
+<h1>Storage Disk Full Runbook</h1>
+<h2>Document control</h2>
+<table border="1" cellpadding="4">
+<tr><th>Field</th><th>Value</th></tr>
+<tr><td>Document ID</td><td>RB-STORAGE-003</td></tr>
+<tr><td>Version</td><td>1.0</td></tr>
+<tr><td>Owner</td><td>Asha Verma</td></tr>
+<tr><td>Department</td><td>Engineering</td></tr>
+<tr><td>Classification</td><td>engineering</td></tr>
+<tr><td>Last updated</td><td>2025-12-05</td></tr>
+</table>
+<h2>Trigger</h2>
+<p>Trigger when disk usage on any storage host is above 90%.</p>
+<h2>Diagnosis and mitigation steps</h2>
+<ol>
+<li>Run cleanup-temp --older-than 7d on the affected host.</li>
+<li>If usage is still above 90%, extend the volume.</li>
+<li>Fail writes over to a healthy storage host.</li>
+<li>Verify write error rate is below 1%.</li>
+</ol>
+<h2>Escalation</h2>
+<table border="1" cellpadding="4">
+<tr><th>Severity</th><th>Page</th><th>Acknowledge within</th></tr>
+<tr><td>SEV2</td><td>Primary on-call</td><td>15 minutes</td></tr>
+</table>
+</body>
+</html>

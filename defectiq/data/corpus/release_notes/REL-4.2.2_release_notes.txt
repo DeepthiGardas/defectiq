@@ -1,0 +1,16 @@
+Release Notes 4.2.2
+===================
+
+--- Document control ---
+
+Field | Value
+Document ID | REL-4.2.2
+Version | 4.2.2
+Owner | Rohan Mehta
+Department | Engineering
+Classification | internal
+Last updated | 2026-01-09
+
+--- Fixes ---
+
+- Hotfix: fixes null pointer exception in the slice renderer (see INC-002)

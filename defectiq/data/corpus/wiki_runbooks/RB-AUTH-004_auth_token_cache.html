@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Auth Token Cache Runbook</title>
+<meta name="author" content="Asha Verma">
+</head>
+<body>
+<h1>Auth Token Cache Runbook</h1>
+<h2>Document control</h2>
+<table border="1" cellpadding="4">
+<tr><th>Field</th><th>Value</th></tr>
+<tr><td>Document ID</td><td>RB-AUTH-004</td></tr>
+<tr><td>Version</td><td>1.0</td></tr>
+<tr><td>Owner</td><td>Asha Verma</td></tr>
+<tr><td>Department</td><td>Engineering</td></tr>
+<tr><td>Classification</td><td>engineering</td></tr>
+<tr><td>Last updated</td><td>2025-12-05</td></tr>
+</table>
+<h2>Trigger</h2>
+<p>Trigger when login p95 latency is above 200 ms for 5 minutes.</p>
+<h2>Diagnosis and mitigation steps</h2>
+<ol>
+<li>Check the cache hit ratio; below 80% means the cache is cold or expired.</li>
+<li>Restart and warm the token cache.</li>
+<li>Raise the database connection pool maximum from 50 to 120.</li>
+<li>Confirm login p95 latency is below 150 ms.</li>
+</ol>
+<h2>Escalation</h2>
+<table border="1" cellpadding="4">
+<tr><th>Severity</th><th>Page</th><th>Acknowledge within</th></tr>
+<tr><td>SEV2</td><td>Primary on-call</td><td>15 minutes</td></tr>
+</table>
+</body>
+</html>
